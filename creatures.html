@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magical Creatures - Wizarding World</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="stars"></div>
+    <div class="twinkling"></div>
+    
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="story.html">STORY</a></li>
+                <li><a href="characters.html">CHARACTERS</a></li>
+                <li><a href="spells.html">SPELLS</a></li>
+                <li><a href="potions.html">POTIONS</a></li>
+                <li><a href="creatures.html" class="active">CREATURES</a></li>
+                <li><a href="quidditch.html">QUIDDITCH</a></li>
+                <li><a href="locations.html">LOCATIONS</a></li>
+                <li><a href="gallery.html">GALLERY</a></li>
+                <li><a href="houses.html">HOUSES</a></li>
+            </ul>
+            <div class="designer-credit">DESIGN BYNURANAJAFAR</div>
+        </div>
+    </nav>
+
+    <main class="creatures-page">
+        <section class="page-header">
+            <h1 class="page-title">Magical Creatures</h1>
+            <p class="page-subtitle">Discover the fantastical beasts of the wizarding world</p>
+        </section>
+
+        <section class="creatures-intro">
+            <div class="intro-box">
+                <h2>Care of Magical Creatures</h2>
+                <p>The wizarding world is home to an incredible variety of magical creatures, from the majestic to the dangerous, from the tiny to the colossal. Understanding these creatures is essential for any witch or wizard.</p>
+                <p>As Newt Scamander wrote: "My philosophy is that worrying means you suffer twice. Most creatures are not malicious by nature—they simply follow their instincts."</p>
+            </div>
+        </section>
+
+        <section class="creature-filter">
+            <div class="filter-tabs">
+                <button class="filter-tab active" data-classification="all">All Creatures</button>
+                <button class="filter-tab" data-classification="xxxxx">XXXXX - Lethal</button>
+                <button class="filter-tab" data-classification="xxxx">XXXX - Dangerous</button>
+                <button class="filter-tab" data-classification="xxx">XXX - Competent Wizard</button>
+                <button class="filter-tab" data-classification="xx">XX - Harmless</button>
+                <button class="filter-tab" data-classification="x">X - Boring</button>
+            </div>
+        </section>
+
+        <section class="creatures-collection">
+            <div class="creatures-grid-detailed">
+                <div class="creature-card-detailed" data-classification="xxxx">
+                    <div class="creature-image-large dragon-creature"></div>
+                    <div class="creature-info">
+                        <div class="classification-badge xxxxx-badge">XXXXX</div>
+                        <h3>Dragon</h3>
+                        <p class="creature-subtitle">Multiple species worldwide</p>
+                        <p class="creature-description">Dragons are among the most famous magical creatures. Ranging from 20-50 feet in length, these reptilian beasts breathe fire and are extremely dangerous. Notable species include the Hungarian Horntail, Chinese Fireball, Swedish Short-Snout, and Welsh Green.</p>
+                        <div class="creature-stats">
+                            <div class="stat-item">
+                                <strong>Diet:</strong> Carnivorous
+                            </div>
+                            <div class="stat-item">
+                                <strong>Lifespan:</strong> Unknown (centuries)
+                            </div>
+                            <div class="stat-item">
+                                <strong>Native to:</strong> Worldwide
+                            </div>
+                            <div class="stat-item">
+                                <strong>Special Abilities:</strong> Flight, Fire-breathing
+                            </div>
+                        </div>
+                        <div class="creature-note">
+                            <strong>Did you know?</strong> Dragon blood has powerful magical properties and is valued at 17 Galleons per pint. Dragon heartstrings are also used as wand cores.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="creature-card-detailed" data-classification="xxxx">
+                    <div class="creature-image-large phoenix-creature"></div>
+                    <div class="creature-info">
+                        <div class="classification-badge xxxx-badge">XXXX</div>
+                        <h3>Phoenix</h3>
+                        <p class="creature-subtitle">Immortal fire bird</p>
+                        <p class="creature-description">A magnificent scarlet bird that bursts into flames upon death and is reborn from the ashes. Phoenix tears have powerful healing properties, and their tail feathers make exceptional wand cores. They are loyal creatures and excellent defenders.</p>
+                        <div class="creature-stats">
+                            <div class="stat-item">
+                                <strong>Diet:</strong> Herbivorous
+                            </div>
+                            <div class="stat-item">
+                                <strong>Lifespan:</strong> Immortal (cyclical rebirth)
+                            </div>
+                            <div class="stat-item">
+                                <strong>Native to:</strong> Egypt, India, China
+                            </div>
+                            <div class="stat-item">
+                                <strong>Special Abilities:</strong> Rebirth, Healing tears, Teleportation
+                            </div>
+                        </div>
+                        <div class="creature-note">
+                            <strong>Did you know?</strong> Fawkes, Dumbledore's phoenix, saved Harry Potter's life in the Chamber of Secrets with his healing tears.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="creature-card-detailed" data-classification="xxxx">
+                    <div class="creature-image-large hippogriff-creature"></div>
+                    <div class="creature-info">
+                        <div class="classification-badge xxxx-badge">XXXX</div>
+                        <h3>Hippogriff</h3>
+                        <p class="creature-subtitle">Half-horse, half-eagle</p>
+                        <p class="creature-description">A proud creature with the head and wings of an eagle and the body of a horse. Hippogriffs are extremely proud and easily offended. One must bow and wait for the creature to bow back before approaching. If trust is earned, they are loyal companions.</p>
+                        <div class="creature-stats">
+                            <div class="stat-item">
+                                <strong>Diet:</strong> Carnivorous (insects, birds, small mammals)
+                            </div>
+                            <div class="stat-item">
+                                <strong>Lifespan:</strong> Unknown
+                            </div>
+                            <div class="stat-item">
+                                <strong>Native to:</strong> Europe
+                            </div>
+                            <div class="stat-item">
+                                <strong>Special Abilities:</strong> Flight
+                            </div>
+                        </div>
+                        <div class="creature-note">
+                            <strong>Did you know?</strong> Buckbeak (later renamed Witherwings) helped Sirius Black escape from Hogwarts and later lived with him.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="creature-card-detailed" data-classification="xxx">
+                    <div class="creature-image-large thestral-creature"></div>
+                    <div class="creature-info">
+                        <div class="classification-badge xxxx-badge">XXXX</div>
+                        <h3>Thestral</h3>
+                        <p class="creature-subtitle">Skeletal winged horse</p>
+                        <p class="creature-description">Eerily skeletal horses with bat-like wings. Thestrals are invisible to those who haven't witnessed death and comprehended it. Despite their grim appearance, they are gentle, loyal, and highly intelligent creatures with an excellent sense of direction.</p>
+                        <div class="creature-stats">
+                            <div class="stat-item">
+                                <strong>Diet:</strong> Carnivorous
+                            </div>
+                            <div class="stat-item">
+                                <strong>Lifespan:</strong> Unknown
+                            </div>
+                            <div class="stat-item">
+                                <strong>Native to:</strong> Great Britain, Ireland
+                            </div>
+                            <div class="stat-item">
+                                <strong>Special Abilities:</strong> Flight, Invisibility to some
+                            </div>
+                        </div>
+                        <div class="creature-note">
+                            <strong>Did you know?</strong> Thestrals pull the Hogwarts carriages and have an uncanny ability to sense where their riders need to go.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="creature-card-detailed" data-classification="xxx">
+                    <div class="creature-image-large basilisk-creature"></div>
+                    <div class="creature-info">
+                        <div class="classification-badge xxxxx-badge">XXXXX</div>
+                        <h3>Basilisk</h3>
+                        <p class="creature-subtitle">King of Serpents</p>
+                        <p class="creature-description">A gigantic serpent that can live for hundreds of years. Born from a chicken's egg hatched beneath a toad. Its deadly gaze kills instantly, and its venom is one of the few substances that can destroy Horcruxes. Spiders flee before it.</p>
+                        <div class="creature-stats">
+                            <div class="stat-item">
+                                <strong>Diet:</strong> Carnivorous (any living creature)
+                            </div>
+                            <div class="stat-item">
+                                <strong>Lifespan:</strong> Up to 900 years
+                            </div>
+                            <div class="stat-item">
+                                <strong>Native to:</strong> Greece (originally)
+                            </div>
+                            <div class="stat-item">
+                                <strong>Special Abilities:</strong> Lethal gaze, Venomous fangs, Parseltongue understanding
+                            </div>
+                        </div>
+                        <div class="creature-note">
+                            <strong>Did you know?</strong> The Basilisk in the Chamber of Secrets was 60 feet long and over 900 years old when Harry destroyed it.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="creature-card-detailed" data-classification="xxx">
+                    <div class="creature-image-large centaur-creature"></div>
+                    <div class="creature-info">
+                        <div class="classification-badge xxxx-badge">XXXX</div>
+                        <h3>Centaur</h3>
+                        <p class="creature-subtitle">Half-human, half-horse</p>
+                        <p class="creature-description">Highly intelligent beings with the upper body of a human and lower body of a horse. Centaurs are skilled in astronomy, divination, healing, and archery. They live in herds in forests and are granted "being" status but prefer to remain apart from wizard affairs.</p>
+                        <div class="creature-stats">
+                            <div class="stat-item">
+                                <strong>Diet:</strong> Omnivorous
+                            </div>
+                            <div class="stat-item">
+                                <strong>Lifespan:</strong> Similar to humans
+                            </div>
+                            <div class="stat-item">
+                                <strong>Native to:</strong> Forests worldwide
+                            </div>
+                            <div class="stat-item">
+                                <strong>Special Abilities:</strong> Divination, Archery, Healing magic
+                            </div>
+                        </div>
+                        <div class="creature-note">
+                            <strong>Did you know?</strong> Firenze, a centaur, briefly taught Divination at Hogwarts, much to the dismay of his herd.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="creature-card-detailed" data-classification="xx">
+                    <div class="creature-image-large house-elf-creature"></div>
+                    <div class="creature-info">
+                        <div class="classification-badge xxx-badge">XXX</div>
+                        <h3>House-Elf</h3>
+                        <p class="creature-subtitle">Magical servant</p>
+                        <p class="creature-description">Small humanoid creatures bound to serve wizarding families. Possessing powerful magic that can bypass certain protections, house-elves are loyal to the point of self-harm. They can only be freed by receiving clothes from their masters.</p>
+                        <div class="creature-stats">
+                            <div class="stat-item">
+                                <strong>Diet:</strong> Omnivorous (often leftovers)
+                            </div>
+                            <div class="stat-item">
+                                <strong>Lifespan:</strong> Over 200 years
+                            </div>
+                            <div class="stat-item">
+                                <strong>Native to:</strong> Wherever wizards live
+                            </div>
+                            <div class="stat-item">
+                                <strong>Special Abilities:</strong> Apparition without wands, Powerful magic
+                            </div>
+                        </div>
+                        <div class="creature-note">
+                            <strong>Did you know?</strong> Dobby sacrificed his life to save Harry Potter and his friends from Malfoy Manor.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="creature-card-detailed" data-classification="xxx">
+                    <div class="creature-image-large acromantula-creature"></div>
+                    <div class="creature-info">
+                        <div class="classification-badge xxxxx-badge">XXXXX</div>
+                        <h3>Acromantula</h3>
+                        <p class="creature-subtitle">Giant intelligent spider</p>
+                        <p class="creature-description">Enormous spiders capable of human speech, created through wizarding experiments. They can grow to 15 feet in diameter. Acromantulas live in dense colonies and are highly aggressive. Their venom is highly valuable but extremely dangerous to collect.</p>
+                        <div class="creature-stats">
+                            <div class="stat-item">
+                                <strong>Diet:</strong> Carnivorous (prefer large prey)
+                            </div>
+                            <div class="stat-item">
+                                <strong>Lifespan:</strong> Unknown
+                            </div>
+                            <div class="stat-item">
+                                <strong>Native to:</strong> Borneo (originally)
+                            </div>
+                            <div class="stat-item">
+                                <strong>Special Abilities:</strong> Web-spinning, Venomous bite, Human speech
+                            </div>
+                        </div>
+                        <div class="creature-note">
+                            <strong>Did you know?</strong> Aragog, Hagrid's Acromantula, fathered hundreds of giant spiders in the Forbidden Forest.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="creature-card-detailed" data-classification="xx">
+                    <div class="creature-image-large bowtruckle-creature"></div>
+                    <div class="creature-info">
+                        <div class="classification-badge xx-badge">XX</div>
+                        <h3>Bowtruckle</h3>
+                        <p class="creature-subtitle">Tree guardian</p>
+                        <p class="creature-description">Small stick-like creatures that guard wand-trees (particularly those whose wood is used for wands). Bowtruckles are generally peaceful but will defend their tree fiercely. They can be pacified with woodlice, their favorite food.</p>
+                        <div class="creature-stats">
+                            <div class="stat-item">
+                                <strong>Diet:</strong> Woodlice, fairy eggs
+                            </div>
+                            <div class="stat-item">
+                                <strong>Lifespan:</strong> Unknown
+                            </div>
+                            <div class="stat-item">
+                                <strong>Native to:</strong> Western England, Southern Germany
+                            </div>
+                            <div class="stat-item">
+                                <strong>Special Abilities:</strong> Lock-picking, Tree camouflage
+                            </div>
+                        </div>
+                        <div class="creature-note">
+                            <strong>Did you know?</strong> Newt Scamander kept a Bowtruckle named Pickett as a companion and lock-picking assistant.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="creature-card-detailed" data-classification="xxx">
+                    <div class="creature-image-large dementor-creature"></div>
+                    <div class="creature-info">
+                        <div class="classification-badge xxxxx-badge">XXXXX (non-being)</div>
+                        <h3>Dementor</h3>
+                        <p class="creature-subtitle">Soul-sucking dark creature</p>
+                        <p class="creature-description">Among the foulest creatures on earth. Dementors feed on positive emotions, leaving victims with only their worst memories. They can perform the "Dementor's Kiss," which removes the soul. Only a Patronus Charm can repel them effectively.</p>
+                        <div class="creature-stats">
+                            <div class="stat-item">
+                                <strong>Diet:</strong> Positive emotions, souls
+                            </div>
+                            <div class="stat-item">
+                                <strong>Lifespan:</strong> Immortal
+                            </div>
+                            <div class="stat-item">
+                                <strong>Native to:</strong> Unknown (guards of Azkaban)
+                            </div>
+                            <div class="stat-item">
+                                <strong>Special Abilities:</strong> Emotion drain, Soul removal, Flight
+                            </div>
+                        </div>
+                        <div class="creature-note">
+                            <strong>Did you know?</strong> Dementors are not truly "alive" and cannot be destroyed, only repelled or controlled.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="creature-card-detailed" data-classification="xx">
+                    <div class="creature-image-large niffler-creature"></div>
+                    <div class="creature-info">
+                        <div class="classification-badge xxx-badge">XXX</div>
+                        <h3>Niffler</h3>
+                        <p class="creature-subtitle">Treasure-hunting creature</p>
+                        <p class="creature-description">A fluffy black creature with a long snout, attracted to anything shiny. Nifflers are gentle and affectionate but can cause chaos as they burrow through furniture and pockets seeking treasure. They have pouches that can hold far more than seems possible.</p>
+                        <div class="creature-stats">
+                            <div class="stat-item">
+                                <strong>Diet:</strong> Omnivorous
+                            </div>
+                            <div class="stat-item">
+                                <strong>Lifespan:</strong> Unknown
+                            </div>
+                            <div class="stat-item">
+                                <strong>Native to:</strong> Britain
+                            </div>
+                            <div class="stat-item">
+                                <strong>Special Abilities:</strong> Treasure detection, Enlarged pouch
+                            </div>
+                        </div>
+                        <div class="creature-note">
+                            <strong>Did you know?</strong> Nifflers are sometimes used by goblins to burrow deep underground in search of treasure.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="creature-card-detailed" data-classification="xx">
+                    <div class="creature-image-large unicorn-creature"></div>
+                    <div class="creature-info">
+                        <div class="classification-badge xxxx-badge">XXXX</div>
+                        <h3>Unicorn</h3>
+                        <p class="creature-subtitle">Pure magical horse</p>
+                        <p class="creature-description">Beautiful pure white horses with a single golden horn. Unicorns are incredibly pure and magical. Their blood can keep you alive even at the point of death, but killing a unicorn is a terrible crime that curses the killer. Unicorn hair is used in wand cores.</p>
+                        <div class="creature-stats">
+                            <div class="stat-item">
+                                <strong>Diet:</strong> Herbivorous
+                            </div>
+                            <div class="stat-item">
+                                <strong>Lifespan:</strong> Unknown (centuries)
+                            </div>
+                            <div class="stat-item">
+                                <strong>Native to:</strong> Forests of Northern Europe
+                            </div>
+                            <div class="stat-item">
+                                <strong>Special Abilities:</strong> Healing properties, Magic immunity
+                            </div>
+                        </div>
+                        <div class="creature-note">
+                            <strong>Did you know?</strong> Unicorn foals are pure gold, turn silver around age two, and grow their horns at around four years old.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="creature-classification-guide">
+            <h2 class="section-title">Ministry Classification Guide</h2>
+            <div class="classification-explanation">
+                <div class="classification-item">
+                    <h3>XXXXX - Known wizard killer / impossible to train or domesticate</h3>
+                    <p>Examples: Dragon, Basilisk, Acromantula, Manticore</p>
+                </div>
+                <div class="classification-item">
+                    <h3>XXXX - Dangerous / requires specialist knowledge / skilled wizard may handle</h3>
+                    <p>Examples: Hippogriff, Phoenix, Centaur, Unicorn</p>
+                </div>
+                <div class="classification-item">
+                    <h3>XXX - Competent wizard should cope</h3>
+                    <p>Examples: Niffler, House-Elf, Kneazle</p>
+                </div>
+                <div class="classification-item">
+                    <h3>XX - Harmless / may be domesticated</h3>
+                    <p>Examples: Bowtruckle, Puffskein, Fairy</p>
+                </div>
+                <div class="classification-item">
+                    <h3>X - Boring</h3>
+                    <p>Examples: Flobberworm</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="magizoology-careers">
+            <h2 class="section-title">Careers in Magizoology</h2>
+            <div class="careers-grid">
+                <div class="career-card">
+                    <h3>🐉 Dragon Keeper</h3>
+                    <p>Work with dragons in reserves worldwide. Extremely dangerous but rewarding for those passionate about these magnificent beasts.</p>
+                    <strong>Famous: Charlie Weasley</strong>
+                </div>
+                <div class="career-card">
+                    <h3>📚 Magizoologist</h3>
+                    <p>Study and document magical creatures. Travel the world researching beast behavior, habitats, and magical properties.</p>
+                    <strong>Famous: Newt Scamander</strong>
+                </div>
+                <div class="career-card">
+                    <h3>🏥 Creature Healer</h3>
+                    <p>Specialize in treating injuries and illnesses in magical creatures. Requires extensive knowledge of creature biology.</p>
+                    <strong>Location: St. Mungo's Dai Llewellyn Ward</strong>
+                </div>
+                <div class="career-card">
+                    <h3>👨‍🏫 Care of Magical Creatures Professor</h3>
+                    <p>Teach students about magical creatures at Hogwarts or other magical schools. Requires patience and expertise.</p>
+                    <strong>Famous: Rubeus Hagrid, Wilhelmina Grubbly-Plank</strong>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Hogwarts School</h4>
+                <p>of Witchcraft and Wizardry</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="story.html">About</a></li>
+                    <li><a href="characters.html">Characters</a></li>
+                    <li><a href="spells.html">Spells</a></li>
+                    <li><a href="potions.html">Potions</a></li>
+                    <li><a href="creatures.html">Creatures</a></li>
+                    <li><a href="houses.html">Houses</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Connect</h4>
+                <p>Join the magical community</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Wizarding World. All rights reserved. Design by INAAIYA</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

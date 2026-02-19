@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spells - Wizarding World</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="stars"></div>
+    <div class="twinkling"></div>
+    
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="story.html">STORY</a></li>
+                <li><a href="characters.html">CHARACTERS</a></li>
+                <li><a href="spells.html" class="active">SPELL</a></li>
+                <li><a href="gallery.html">GALLERY</a></li>
+                <li><a href="houses.html">HOUSES</a></li>
+            </ul>
+            <div class="designer-credit">DESIGN BY NURANAJAFAR</div>
+        </div>
+    </nav>
+
+    <main class="spells-page">
+        <section class="page-header">
+            <h1 class="page-title">Master the Spells</h1>
+            <p class="page-subtitle">Learn the ancient art of magic</p>
+        </section>
+
+        <section class="spell-filter-section">
+            <div class="filter-tabs">
+                <button class="filter-tab active" data-category="all">All Spells</button>
+                <button class="filter-tab" data-category="charm">Charms</button>
+                <button class="filter-tab" data-category="transfiguration">Transfiguration</button>
+                <button class="filter-tab" data-category="defense">Defense</button>
+                <button class="filter-tab" data-category="curse">Curses</button>
+                <button class="filter-tab" data-category="healing">Healing</button>
+            </div>
+            <div class="search-box">
+                <input type="text" id="spellSearch" placeholder="Search spells...">
+            </div>
+        </section>
+
+        <section class="spells-collection">
+            <div class="spells-grid-detailed">
+                <div class="spell-card-detailed" data-category="charm">
+                    <div class="spell-icon-large lumos-icon"></div>
+                    <div class="spell-info">
+                        <h3 class="spell-name-large">Lumos</h3>
+                        <span class="spell-category-badge charm-badge">Charm</span>
+                        <p class="spell-effect">Illuminate</p>
+                        <p class="spell-description">Creates a bright light at the tip of the wand, useful for navigating dark places.</p>
+                        <div class="spell-details">
+                            <span class="spell-detail-item">📖 Difficulty: Beginner</span>
+                            <span class="spell-detail-item">⚡ Type: Support/Utility</span>
+                            <span class="spell-detail-item">🎯 Range: Personal</span>
+                        </div>
+                        <button class="learn-spell-btn">Learn More</button>
+                    </div>
+                </div>
+
+                <div class="spell-card-detailed" data-category="charm">
+                    <div class="spell-icon-large expelliarmus-icon"></div>
+                    <div class="spell-info">
+                        <h3 class="spell-name-large">Expelliarmus</h3>
+                        <span class="spell-category-badge charm-badge">Charm</span>
+                        <p class="spell-effect">Disarming Charm</p>
+                        <p class="spell-description">Forces an opponent to release whatever they're holding, particularly useful in duels.</p>
+                        <div class="spell-details">
+                            <span class="spell-detail-item">📖 Difficulty: Intermediate</span>
+                            <span class="spell-detail-item">⚡ Type: Attack/Crowd Control</span>
+                            <span class="spell-detail-item">🎯 Range: Medium</span>
+                        </div>
+                        <button class="learn-spell-btn">Learn More</button>
+                    </div>
+                </div>
+
+                <div class="spell-card-detailed" data-category="defense">
+                    <div class="spell-icon-large protego-icon"></div>
+                    <div class="spell-info">
+                        <h3 class="spell-name-large">Protego</h3>
+                        <span class="spell-category-badge defense-badge">Defense</span>
+                        <p class="spell-effect">Shield Charm</p>
+                        <p class="spell-description">Creates an invisible shield that deflects spells and physical attacks.</p>
+                        <div class="spell-details">
+                            <span class="spell-detail-item">📖 Difficulty: Intermediate</span>
+                            <span class="spell-detail-item">⚡ Type: Defensive</span>
+                            <span class="spell-detail-item">🎯 Range: Personal</span>
+                        </div>
+                        <button class="learn-spell-btn">Learn More</button>
+                    </div>
+                </div>
+
+                <div class="spell-card-detailed" data-category="charm">
+                    <div class="spell-icon-large stupefy-icon"></div>
+                    <div class="spell-info">
+                        <h3 class="spell-name-large">Stupefy</h3>
+                        <span class="spell-category-badge charm-badge">Charm</span>
+                        <p class="spell-effect">Stunning Spell</p>
+                        <p class="spell-description">Stuns the target, rendering them unconscious temporarily.</p>
+                        <div class="spell-details">
+                            <span class="spell-detail-item">📖 Difficulty: Intermediate</span>
+                            <span class="spell-detail-item">⚡ Type: Attack/Offensive</span>
+                            <span class="spell-detail-item">🎯 Range: Medium</span>
+                        </div>
+                        <button class="learn-spell-btn">Learn More</button>
+                    </div>
+                </div>
+
+                <div class="spell-card-detailed" data-category="curse">
+                    <div class="spell-icon-large avada-icon"></div>
+                    <div class="spell-info">
+                        <h3 class="spell-name-large">Avada Kedavra</h3>
+                        <span class="spell-category-badge curse-badge">Unforgivable Curse</span>
+                        <p class="spell-effect">Killing Curse</p>
+                        <p class="spell-description">Causes instant death. One of the three Unforgivable Curses, use results in life sentence in Azkaban.</p>
+                        <div class="spell-details">
+                            <span class="spell-detail-item">📖 Difficulty: Advanced</span>
+                            <span class="spell-detail-item">⚡ Type: Attack/Lethal</span>
+                            <span class="spell-detail-item">🎯 Range: Long</span>
+                        </div>
+                        <button class="learn-spell-btn">Learn More</button>
+                    </div>
+                </div>
+
+                <div class="spell-card-detailed" data-category="defense">
+                    <div class="spell-icon-large patronus-icon"></div>
+                    <div class="spell-info">
+                        <h3 class="spell-name-large">Expecto Patronum</h3>
+                        <span class="spell-category-badge defense-badge">Defense</span>
+                        <p class="spell-effect">Patronus Charm</p>
+                        <p class="spell-description">Conjures a Patronus, a magical guardian that protects against Dementors and Lethifolds.</p>
+                        <div class="spell-details">
+                            <span class="spell-detail-item">📖 Difficulty: Advanced</span>
+                            <span class="spell-detail-item">⚡ Type: Defensive/Support</span>
+                            <span class="spell-detail-item">🎯 Range: Area</span>
+                        </div>
+                        <button class="learn-spell-btn">Learn More</button>
+                    </div>
+                </div>
+
+                <div class="spell-card-detailed" data-category="transfiguration">
+                    <div class="spell-icon-large wingardium-icon"></div>
+                    <div class="spell-info">
+                        <h3 class="spell-name-large">Wingardium Leviosa</h3>
+                        <span class="spell-category-badge transfiguration-badge">Charm</span>
+                        <p class="spell-effect">Levitation Charm</p>
+                        <p class="spell-description">Makes objects fly or levitate through the air with proper wand movement.</p>
+                        <div class="spell-details">
+                            <span class="spell-detail-item">📖 Difficulty: Beginner</span>
+                            <span class="spell-detail-item">⚡ Type: Utility</span>
+                            <span class="spell-detail-item">🎯 Range: Medium</span>
+                        </div>
+                        <button class="learn-spell-btn">Learn More</button>
+                    </div>
+                </div>
+
+                <div class="spell-card-detailed" data-category="charm">
+                    <div class="spell-icon-large accio-icon"></div>
+                    <div class="spell-info">
+                        <h3 class="spell-name-large">Accio</h3>
+                        <span class="spell-category-badge charm-badge">Charm</span>
+                        <p class="spell-effect">Summoning Charm</p>
+                        <p class="spell-description">Summons an object towards the caster from a distance.</p>
+                        <div class="spell-details">
+                            <span class="spell-detail-item">📖 Difficulty: Intermediate</span>
+                            <span class="spell-detail-item">⚡ Type: Utility</span>
+                            <span class="spell-detail-item">🎯 Range: Variable</span>
+                        </div>
+                        <button class="learn-spell-btn">Learn More</button>
+                    </div>
+                </div>
+
+                <div class="spell-card-detailed" data-category="curse">
+                    <div class="spell-icon-large crucio-icon"></div>
+                    <div class="spell-info">
+                        <h3 class="spell-name-large">Crucio</h3>
+                        <span class="spell-category-badge curse-badge">Unforgivable Curse</span>
+                        <p class="spell-effect">Cruciatus Curse</p>
+                        <p class="spell-description">Inflicts unbearable pain on the victim. Another Unforgivable Curse.</p>
+                        <div class="spell-details">
+                            <span class="spell-detail-item">📖 Difficulty: Advanced</span>
+                            <span class="spell-detail-item">⚡ Type: Torture</span>
+                            <span class="spell-detail-item">🎯 Range: Medium</span>
+                        </div>
+                        <button class="learn-spell-btn">Learn More</button>
+                    </div>
+                </div>
+
+                <div class="spell-card-detailed" data-category="curse">
+                    <div class="spell-icon-large imperio-icon"></div>
+                    <div class="spell-info">
+                        <h3 class="spell-name-large">Imperio</h3>
+                        <span class="spell-category-badge curse-badge">Unforgivable Curse</span>
+                        <p class="spell-effect">Imperius Curse</p>
+                        <p class="spell-description">Places victim under complete control of the caster. The third Unforgivable Curse.</p>
+                        <div class="spell-details">
+                            <span class="spell-detail-item">📖 Difficulty: Advanced</span>
+                            <span class="spell-detail-item">⚡ Type: Control</span>
+                            <span class="spell-detail-item">🎯 Range: Medium</span>
+                        </div>
+                        <button class="learn-spell-btn">Learn More</button>
+                    </div>
+                </div>
+
+                <div class="spell-card-detailed" data-category="healing">
+                    <div class="spell-icon-large episkey-icon"></div>
+                    <div class="spell-info">
+                        <h3 class="spell-name-large">Episkey</h3>
+                        <span class="spell-category-badge healing-badge">Healing</span>
+                        <p class="spell-effect">Healing Spell</p>
+                        <p class="spell-description">Heals minor injuries such as broken noses and minor cuts.</p>
+                        <div class="spell-details">
+                            <span class="spell-detail-item">📖 Difficulty: Intermediate</span>
+                            <span class="spell-detail-item">⚡ Type: Healing</span>
+                            <span class="spell-detail-item">🎯 Range: Touch</span>
+                        </div>
+                        <button class="learn-spell-btn">Learn More</button>
+                    </div>
+                </div>
+
+                <div class="spell-card-detailed" data-category="charm">
+                    <div class="spell-icon-large alohomora-icon"></div>
+                    <div class="spell-info">
+                        <h3 class="spell-name-large">Alohomora</h3>
+                        <span class="spell-category-badge charm-badge">Charm</span>
+                        <p class="spell-effect">Unlocking Charm</p>
+                        <p class="spell-description">Opens locked doors and windows. Cannot open doors protected by more advanced magic.</p>
+                        <div class="spell-details">
+                            <span class="spell-detail-item">📖 Difficulty: Beginner</span>
+                            <span class="spell-detail-item">⚡ Type: Utility</span>
+                            <span class="spell-detail-item">🎯 Range: Close</span>
+                        </div>
+                        <button class="learn-spell-btn">Learn More</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="spell-categories-info">
+            <h2 class="info-title">Understanding Spell Categories</h2>
+            <div class="categories-grid">
+                <div class="category-info-card">
+                    <h3>Charms</h3>
+                    <p>Spells that add properties to objects or creatures. Generally considered the most versatile branch of magic.</p>
+                </div>
+                <div class="category-info-card">
+                    <h3>Transfiguration</h3>
+                    <p>Magic that changes the form or appearance of an object or creature. Requires precise wand movements.</p>
+                </div>
+                <div class="category-info-card">
+                    <h3>Defense Against Dark Arts</h3>
+                    <p>Protective spells and counter-curses used to defend against dark magic and dark creatures.</p>
+                </div>
+                <div class="category-info-card">
+                    <h3>Dark Arts / Curses</h3>
+                    <p>Malicious magic designed to harm, control, or kill. The three Unforgivable Curses are illegal.</p>
+                </div>
+                <div class="category-info-card">
+                    <h3>Healing Magic</h3>
+                    <p>Spells used to heal injuries and cure ailments. Requires extensive training and knowledge.</p>
+                </div>
+                <div class="category-info-card">
+                    <h3>Utility Spells</h3>
+                    <p>Everyday magic for practical purposes such as cleaning, repairing, and organizing.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Hogwarts School</h4>
+                <p>of Witchcraft and Wizardry</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="story.html">About</a></li>
+                    <li><a href="characters.html">Characters</a></li>
+                    <li><a href="spells.html">Spells</a></li>
+                    <li><a href="houses.html">Houses</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Connect</h4>
+                <p>Join the magical community</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Wizarding World. All rights reserved. Design by INAAIYA</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

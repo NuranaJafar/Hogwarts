@@ -1,0 +1,1215 @@
+/* Additional CSS for Potions, Creatures, Quidditch, and Locations Pages */
+
+/* Potions Page Styles */
+.potions-page {
+    padding: 2rem;
+}
+
+.potions-intro {
+    max-width: 1200px;
+    margin: 0 auto 4rem;
+    padding: 3rem;
+    background: rgba(211, 166, 37, 0.05);
+    border-radius: 15px;
+}
+
+.intro-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+}
+
+.intro-text h2 {
+    font-family: 'Cinzel', serif;
+    font-size: 2.5rem;
+    color: var(--gold);
+    margin-bottom: 1.5rem;
+}
+
+.intro-text p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: rgba(244, 244, 244, 0.9);
+    margin-bottom: 1rem;
+}
+
+.cauldron-animation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cauldron {
+    width: 200px;
+    height: 200px;
+    background: radial-gradient(circle, rgba(139, 69, 19, 0.5), rgba(0, 0, 0, 0.8));
+    border-radius: 50%;
+    position: relative;
+    animation: float 3s ease-in-out infinite;
+}
+
+.bubbles,
+.steam {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+.potion-filter-section {
+    padding: 2rem;
+    margin-bottom: 3rem;
+}
+
+.potions-collection {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.potions-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 3rem;
+}
+
+.potion-card {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    padding: 2rem;
+    border: 2px solid rgba(211, 166, 37, 0.3);
+    transition: all 0.4s ease;
+}
+
+.potion-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--gold);
+    box-shadow: 0 20px 50px rgba(211, 166, 37, 0.3);
+}
+
+.potion-vial {
+    width: 100px;
+    height: 150px;
+    margin: 0 auto 1.5rem;
+    position: relative;
+    border-radius: 10px 10px 50px 50px;
+    overflow: hidden;
+    border: 3px solid rgba(211, 166, 37, 0.5);
+}
+
+.liquid {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 70%;
+    animation: bubbling 3s ease-in-out infinite;
+}
+
+.healing-vial .liquid {
+    background: linear-gradient(to top, rgba(255, 0, 100, 0.6), rgba(255, 100, 150, 0.4));
+}
+
+.transformation-vial .liquid {
+    background: linear-gradient(to top, rgba(138, 43, 226, 0.6), rgba(186, 85, 211, 0.4));
+}
+
+.enhancement-vial .liquid {
+    background: linear-gradient(to top, rgba(255, 215, 0, 0.6), rgba(255, 255, 100, 0.4));
+}
+
+.love-vial .liquid {
+    background: linear-gradient(to top, rgba(255, 192, 203, 0.6), rgba(255, 105, 180, 0.4));
+}
+
+.poison-vial .liquid {
+    background: linear-gradient(to top, rgba(0, 255, 0, 0.6), rgba(50, 205, 50, 0.4));
+}
+
+@keyframes bubbling {
+    0%, 100% { height: 70%; }
+    50% { height: 75%; }
+}
+
+.glow {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.3), transparent);
+    animation: pulse 2s ease-in-out infinite;
+}
+
+.potion-details h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 2rem;
+    color: var(--gold);
+    margin-bottom: 0.5rem;
+}
+
+.potion-type {
+    display: inline-block;
+    padding: 0.3rem 1rem;
+    border-radius: 15px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.healing-type {
+    background: rgba(255, 0, 100, 0.3);
+    color: #faa;
+}
+
+.transformation-type {
+    background: rgba(138, 43, 226, 0.3);
+    color: #daf;
+}
+
+.enhancement-type {
+    background: rgba(255, 215, 0, 0.3);
+    color: #ffa;
+}
+
+.love-type {
+    background: rgba(255, 192, 203, 0.3);
+    color: #fcc;
+}
+
+.poison-type {
+    background: rgba(0, 255, 0, 0.3);
+    color: #afa;
+}
+
+.potion-effect {
+    font-size: 1.1rem;
+    color: rgba(244, 244, 244, 0.8);
+    margin-bottom: 1rem;
+    font-style: italic;
+}
+
+.potion-description {
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+    color: rgba(244, 244, 244, 0.9);
+}
+
+.ingredients-list {
+    margin: 1.5rem 0;
+    padding: 1rem;
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+}
+
+.ingredients-list h4 {
+    font-family: 'Cinzel', serif;
+    color: var(--gold);
+    margin-bottom: 0.75rem;
+}
+
+.ingredients-list ul {
+    list-style: none;
+}
+
+.ingredients-list li {
+    padding: 0.3rem 0;
+    color: rgba(244, 244, 244, 0.8);
+}
+
+.brewing-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    color: rgba(244, 244, 244, 0.7);
+}
+
+.potion-brewing-guide,
+.famous-potioneers,
+.safety-warning {
+    max-width: 1200px;
+    margin: 4rem auto;
+    padding: 3rem;
+}
+
+.techniques-grid,
+.potioneers-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.technique-card,
+.potioneer-card {
+    padding: 2rem;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    border: 2px solid rgba(211, 166, 37, 0.3);
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.technique-card:hover,
+.potioneer-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--gold);
+    box-shadow: 0 15px 40px rgba(211, 166, 37, 0.3);
+}
+
+.technique-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.technique-card h3,
+.potioneer-card h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 1.5rem;
+    color: var(--gold);
+    margin-bottom: 1rem;
+}
+
+.potioneer-image {
+    width: 150px;
+    height: 150px;
+    margin: 0 auto 1rem;
+    border-radius: 50%;
+    background: rgba(211, 166, 37, 0.2);
+}
+
+.potioneer-title {
+    font-size: 1.1rem;
+    color: rgba(244, 244, 244, 0.7);
+    margin-bottom: 0.75rem;
+    font-style: italic;
+}
+
+.safety-warning {
+    background: rgba(255, 0, 0, 0.1);
+    border: 2px solid rgba(255, 0, 0, 0.3);
+    border-radius: 15px;
+}
+
+.warning-content h2 {
+    font-family: 'Cinzel', serif;
+    font-size: 2rem;
+    color: #ff6b6b;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.warning-content ul {
+    list-style: none;
+}
+
+.warning-content li {
+    padding: 0.75rem 0;
+    border-bottom: 1px solid rgba(255, 0, 0, 0.2);
+    color: rgba(244, 244, 244, 0.9);
+}
+
+/* Creatures Page Styles */
+.creatures-page {
+    padding: 2rem;
+}
+
+.creatures-intro {
+    max-width: 1000px;
+    margin: 0 auto 4rem;
+    text-align: center;
+}
+
+.intro-box {
+    padding: 3rem;
+    background: rgba(211, 166, 37, 0.05);
+    border-radius: 15px;
+    border: 2px solid rgba(211, 166, 37, 0.3);
+}
+
+.intro-box h2 {
+    font-family: 'Cinzel', serif;
+    font-size: 2.5rem;
+    color: var(--gold);
+    margin-bottom: 1.5rem;
+}
+
+.intro-box p {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: rgba(244, 244, 244, 0.9);
+    margin-bottom: 1rem;
+}
+
+.creature-filter {
+    padding: 2rem;
+    margin-bottom: 3rem;
+}
+
+.creatures-collection {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.creatures-grid-detailed {
+    display: grid;
+    gap: 4rem;
+}
+
+.creature-card-detailed {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    padding: 3rem;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    border: 2px solid rgba(211, 166, 37, 0.3);
+    transition: all 0.4s ease;
+}
+
+.creature-card-detailed:hover {
+    border-color: var(--gold);
+    box-shadow: 0 20px 60px rgba(211, 166, 37, 0.4);
+    transform: scale(1.02);
+}
+
+.creature-image-large {
+    height: 400px;
+    background: linear-gradient(135deg, rgba(211, 166, 37, 0.2), rgba(10, 14, 39, 0.8)),
+                url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><rect fill="%23444" width="400" height="400"/></svg>');
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    border: 2px solid rgba(211, 166, 37, 0.3);
+}
+
+.classification-badge {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    letter-spacing: 1px;
+}
+
+.xxxxx-badge {
+    background: rgba(200, 0, 0, 0.3);
+    color: #faa;
+    border: 2px solid rgba(200, 0, 0, 0.5);
+}
+
+.xxxx-badge {
+    background: rgba(255, 140, 0, 0.3);
+    color: #fda;
+    border: 2px solid rgba(255, 140, 0, 0.5);
+}
+
+.xxx-badge {
+    background: rgba(255, 215, 0, 0.3);
+    color: #ffa;
+    border: 2px solid rgba(255, 215, 0, 0.5);
+}
+
+.xx-badge {
+    background: rgba(50, 205, 50, 0.3);
+    color: #afa;
+    border: 2px solid rgba(50, 205, 50, 0.5);
+}
+
+.x-badge {
+    background: rgba(100, 100, 100, 0.3);
+    color: #ccc;
+    border: 2px solid rgba(100, 100, 100, 0.5);
+}
+
+.creature-info h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 2.5rem;
+    color: var(--gold);
+    margin-bottom: 0.5rem;
+}
+
+.creature-subtitle {
+    font-size: 1.2rem;
+    color: rgba(244, 244, 244, 0.7);
+    margin-bottom: 1.5rem;
+    font-style: italic;
+}
+
+.creature-description {
+    line-height: 1.8;
+    margin-bottom: 2rem;
+    color: rgba(244, 244, 244, 0.9);
+    font-size: 1.05rem;
+}
+
+.creature-stats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.creature-stats .stat-item {
+    padding: 1rem;
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    border: 1px solid rgba(211, 166, 37, 0.2);
+}
+
+.creature-stats .stat-item strong {
+    color: var(--gold);
+    display: block;
+    margin-bottom: 0.3rem;
+}
+
+.creature-note {
+    padding: 1.5rem;
+    background: rgba(211, 166, 37, 0.1);
+    border-left: 4px solid var(--gold);
+    border-radius: 5px;
+    margin-top: 2rem;
+}
+
+.creature-note strong {
+    color: var(--gold);
+}
+
+.creature-classification-guide,
+.magizoology-careers {
+    max-width: 1200px;
+    margin: 4rem auto;
+    padding: 3rem;
+    background: rgba(211, 166, 37, 0.05);
+    border-radius: 15px;
+}
+
+.classification-explanation {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.classification-item {
+    padding: 2rem;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+    border-left: 4px solid var(--gold);
+}
+
+.classification-item h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 1.3rem;
+    color: var(--gold);
+    margin-bottom: 0.75rem;
+}
+
+.careers-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.career-card {
+    padding: 2rem;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    border: 2px solid rgba(211, 166, 37, 0.3);
+    transition: all 0.3s ease;
+}
+
+.career-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--gold);
+    box-shadow: 0 15px 40px rgba(211, 166, 37, 0.3);
+}
+
+.career-card h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 1.5rem;
+    color: var(--gold);
+    margin-bottom: 1rem;
+}
+
+.career-card strong {
+    display: block;
+    margin-top: 1rem;
+    color: rgba(244, 244, 244, 0.7);
+    font-size: 0.9rem;
+}
+
+/* Quidditch Page Styles */
+.quidditch-page {
+    padding: 2rem;
+}
+
+.quidditch-intro {
+    max-width: 1000px;
+    margin: 0 auto 4rem;
+    padding: 3rem;
+    background: rgba(211, 166, 37, 0.05);
+    border-radius: 15px;
+    text-align: center;
+}
+
+.intro-content-full h2 {
+    font-family: 'Cinzel', serif;
+    font-size: 2.5rem;
+    color: var(--gold);
+    margin-bottom: 1.5rem;
+}
+
+.intro-content-full p {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: rgba(244, 244, 244, 0.9);
+    margin-bottom: 2rem;
+}
+
+.quidditch-quote {
+    font-family: 'Cinzel', serif;
+    font-size: 1.3rem;
+    font-style: italic;
+    color: var(--gold);
+    padding: 2rem;
+    border-left: 4px solid var(--gold);
+    margin: 2rem 0;
+}
+
+.quidditch-quote span {
+    display: block;
+    margin-top: 1rem;
+    font-size: 1rem;
+    color: rgba(244, 244, 244, 0.7);
+}
+
+.game-basics,
+.team-positions,
+.hogwarts-teams,
+.famous-brooms,
+.famous-matches,
+.quidditch-rules,
+.professional-teams,
+.quidditch-trivia {
+    max-width: 1400px;
+    margin: 4rem auto;
+    padding: 2rem;
+}
+
+.basics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.basic-card {
+    padding: 2rem;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    border: 2px solid rgba(211, 166, 37, 0.3);
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.basic-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--gold);
+    box-shadow: 0 15px 40px rgba(211, 166, 37, 0.3);
+}
+
+.basic-icon {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+}
+
+.basic-card h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 1.8rem;
+    color: var(--gold);
+    margin-bottom: 1rem;
+}
+
+.positions-detailed {
+    display: grid;
+    gap: 3rem;
+    margin-top: 2rem;
+}
+
+.position-card {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 2rem;
+    padding: 2rem;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    border: 2px solid rgba(211, 166, 37, 0.3);
+    transition: all 0.3s ease;
+}
+
+.position-card:hover {
+    border-color: var(--gold);
+    box-shadow: 0 15px 40px rgba(211, 166, 37, 0.3);
+}
+
+.position-image {
+    height: 250px;
+    background: linear-gradient(135deg, rgba(211, 166, 37, 0.2), rgba(10, 14, 39, 0.8)),
+                url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 250"><rect fill="%23555" width="300" height="250"/></svg>');
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+}
+
+.position-info h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 2rem;
+    color: var(--gold);
+    margin-bottom: 0.5rem;
+}
+
+.position-role {
+    font-size: 1.1rem;
+    color: rgba(244, 244, 244, 0.7);
+    margin-bottom: 1rem;
+    font-style: italic;
+}
+
+.famous-players {
+    margin-top: 1.5rem;
+    padding: 1rem;
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+}
+
+.famous-players strong {
+    display: block;
+    color: var(--gold);
+    margin-bottom: 0.5rem;
+}
+
+.famous-players ul {
+    list-style: none;
+}
+
+.famous-players li {
+    padding: 0.3rem 0;
+    color: rgba(244, 244, 244, 0.8);
+}
+
+.house-teams-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 3rem;
+    margin-top: 2rem;
+}
+
+.house-team {
+    padding: 2rem;
+    border-radius: 15px;
+    border: 3px solid;
+    background: rgba(255, 255, 255, 0.05);
+    transition: all 0.3s ease;
+}
+
+.house-team:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 50px rgba(211, 166, 37, 0.3);
+}
+
+.gryffindor-team {
+    border-color: var(--gryffindor-secondary);
+}
+
+.slytherin-team {
+    border-color: var(--slytherin-primary);
+}
+
+.ravenclaw-team {
+    border-color: var(--ravenclaw-secondary);
+}
+
+.hufflepuff-team {
+    border-color: var(--hufflepuff-primary);
+}
+
+.house-team h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 2rem;
+    color: var(--gold);
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.team-roster {
+    margin-bottom: 2rem;
+}
+
+.roster-position {
+    padding: 0.75rem 0;
+    border-bottom: 1px solid rgba(211, 166, 37, 0.2);
+    color: rgba(244, 244, 244, 0.9);
+}
+
+.roster-position strong {
+    color: var(--gold);
+}
+
+.team-achievements h4 {
+    font-family: 'Cinzel', serif;
+    color: var(--gold);
+    margin-bottom: 0.75rem;
+}
+
+.team-achievements ul {
+    list-style: none;
+}
+
+.team-achievements li {
+    padding: 0.5rem 0;
+    color: rgba(244, 244, 244, 0.8);
+}
+
+.brooms-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.broom-card {
+    padding: 2rem;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    border: 2px solid rgba(211, 166, 37, 0.3);
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.broom-card.featured {
+    border: 3px solid var(--gold);
+    background: rgba(211, 166, 37, 0.1);
+}
+
+.broom-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--gold);
+    box-shadow: 0 15px 40px rgba(211, 166, 37, 0.3);
+}
+
+.broom-image {
+    height: 150px;
+    margin: 0 auto 1.5rem;
+    background: linear-gradient(to right, rgba(139, 69, 19, 0.5), rgba(160, 82, 45, 0.3));
+    border-radius: 10px;
+}
+
+.broom-card h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 1.8rem;
+    color: var(--gold);
+    margin-bottom: 0.75rem;
+}
+
+.broom-stats {
+    font-size: 1.1rem;
+    color: rgba(244, 244, 244, 0.8);
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.broom-price {
+    margin-top: 1rem;
+    padding: 0.5rem;
+    background: rgba(211, 166, 37, 0.2);
+    border-radius: 5px;
+    color: var(--gold);
+    font-weight: 600;
+}
+
+.matches-timeline {
+    display: grid;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.match-card {
+    padding: 2rem;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    border: 2px solid rgba(211, 166, 37, 0.3);
+    transition: all 0.3s ease;
+}
+
+.match-card.featured-match {
+    border: 3px solid var(--gold);
+    background: rgba(211, 166, 37, 0.1);
+}
+
+.match-card:hover {
+    transform: translateX(10px);
+    border-color: var(--gold);
+    box-shadow: 0 15px 40px rgba(211, 166, 37, 0.3);
+}
+
+.match-card h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 1.8rem;
+    color: var(--gold);
+    margin-bottom: 0.75rem;
+}
+
+.match-score {
+    font-size: 1.3rem;
+    color: rgba(244, 244, 244, 0.8);
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.rules-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    margin-top: 2rem;
+}
+
+.rules-column h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 1.8rem;
+    color: var(--gold);
+    margin-bottom: 1rem;
+}
+
+.rules-column ul {
+    list-style: none;
+}
+
+.rules-column li {
+    padding: 0.5rem 0;
+    color: rgba(244, 244, 244, 0.9);
+    border-bottom: 1px solid rgba(211, 166, 37, 0.2);
+}
+
+.pro-teams-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.pro-team-card {
+    padding: 2rem;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    border: 2px solid rgba(211, 166, 37, 0.3);
+    transition: all 0.3s ease;
+}
+
+.pro-team-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--gold);
+    box-shadow: 0 15px 40px rgba(211, 166, 37, 0.3);
+}
+
+.pro-team-card h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 1.6rem;
+    color: var(--gold);
+    margin-bottom: 0.5rem;
+}
+
+.team-location {
+    font-size: 1rem;
+    color: rgba(244, 244, 244, 0.7);
+    margin-bottom: 1rem;
+    font-style: italic;
+}
+
+.trivia-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.trivia-card {
+    padding: 2rem;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    border: 2px solid rgba(211, 166, 37, 0.3);
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.trivia-card:hover {
+    transform: scale(1.05);
+    border-color: var(--gold);
+    box-shadow: 0 15px 40px rgba(211, 166, 37, 0.3);
+}
+
+.trivia-card h4 {
+    font-family: 'Cinzel', serif;
+    font-size: 1.4rem;
+    color: var(--gold);
+    margin-bottom: 1rem;
+}
+
+/* Locations Page Styles */
+.locations-page {
+    padding: 2rem;
+}
+
+.locations-intro {
+    max-width: 1000px;
+    margin: 0 auto 4rem;
+    text-align: center;
+}
+
+.intro-text-center {
+    padding: 3rem;
+    background: rgba(211, 166, 37, 0.05);
+    border-radius: 15px;
+}
+
+.intro-text-center h2 {
+    font-family: 'Cinzel', serif;
+    font-size: 2.5rem;
+    color: var(--gold);
+    margin-bottom: 1.5rem;
+}
+
+.intro-text-center p {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: rgba(244, 244, 244, 0.9);
+}
+
+.location-categories {
+    padding: 2rem;
+    margin-bottom: 3rem;
+}
+
+.category-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.category-tab {
+    padding: 0.75rem 1.5rem;
+    background: rgba(255, 255, 255, 0.05);
+    border: 2px solid rgba(211, 166, 37, 0.3);
+    color: var(--light-text);
+    font-family: 'Cinzel', serif;
+    font-size: 0.95rem;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.category-tab:hover,
+.category-tab.active {
+    background: var(--gold);
+    color: #000;
+    border-color: var(--gold);
+    transform: translateY(-3px);
+}
+
+.locations-collection {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.location-detailed-card {
+    margin-bottom: 4rem;
+    padding: 3rem;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    border: 2px solid rgba(211, 166, 37, 0.3);
+    transition: all 0.4s ease;
+}
+
+.location-detailed-card:hover {
+    border-color: var(--gold);
+    box-shadow: 0 20px 60px rgba(211, 166, 37, 0.4);
+}
+
+.location-main-image {
+    height: 400px;
+    background: linear-gradient(135deg, rgba(211, 166, 37, 0.2), rgba(10, 14, 39, 0.8)),
+                url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400"><rect fill="%23666" width="1200" height="400"/></svg>');
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    margin-bottom: 2rem;
+    border: 2px solid rgba(211, 166, 37, 0.3);
+}
+
+.location-content-detailed h2 {
+    font-family: 'Cinzel', serif;
+    font-size: 3rem;
+    color: var(--gold);
+    margin-bottom: 0.5rem;
+}
+
+.location-region {
+    font-size: 1.2rem;
+    color: rgba(244, 244, 244, 0.7);
+    margin-bottom: 1.5rem;
+    font-style: italic;
+}
+
+.location-description {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: rgba(244, 244, 244, 0.9);
+    margin-bottom: 2rem;
+}
+
+.location-features {
+    margin: 2rem 0;
+}
+
+.location-features h3,
+.location-facts h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 2rem;
+    color: var(--gold);
+    margin-bottom: 1.5rem;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 1.5rem;
+}
+
+.feature-item {
+    padding: 1.5rem;
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    border: 1px solid rgba(211, 166, 37, 0.2);
+}
+
+.feature-item h4 {
+    font-family: 'Cinzel', serif;
+    font-size: 1.3rem;
+    color: var(--gold);
+    margin-bottom: 0.75rem;
+}
+
+.feature-item p {
+    color: rgba(244, 244, 244, 0.8);
+    line-height: 1.6;
+}
+
+.location-facts ul {
+    list-style: none;
+}
+
+.location-facts li {
+    padding: 0.75rem 0;
+    border-bottom: 1px solid rgba(211, 166, 37, 0.2);
+    color: rgba(244, 244, 244, 0.9);
+}
+
+.location-facts li:before {
+    content: '✨ ';
+    color: var(--gold);
+}
+
+.wizarding-world-map {
+    max-width: 1200px;
+    margin: 4rem auto;
+    padding: 3rem;
+    background: rgba(211, 166, 37, 0.05);
+    border-radius: 15px;
+}
+
+.map-description {
+    text-align: center;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: rgba(244, 244, 244, 0.9);
+    margin-bottom: 2rem;
+}
+
+.world-locations-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.world-location {
+    padding: 2rem;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    border: 2px solid rgba(211, 166, 37, 0.3);
+    transition: all 0.3s ease;
+}
+
+.world-location:hover {
+    transform: translateY(-5px);
+    border-color: var(--gold);
+    box-shadow: 0 10px 30px rgba(211, 166, 37, 0.3);
+}
+
+.world-location h4 {
+    font-family: 'Cinzel', serif;
+    font-size: 1.5rem;
+    color: var(--gold);
+    margin-bottom: 0.75rem;
+}
+
+.world-location p {
+    color: rgba(244, 244, 244, 0.8);
+}
+
+/* Responsive Design for New Pages */
+@media (max-width: 1024px) {
+    .intro-content,
+    .creature-card-detailed,
+    .position-card,
+    .rules-content {
+        grid-template-columns: 1fr;
+    }
+
+    .potions-grid,
+    .brooms-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .techniques-grid,
+    .potioneers-grid,
+    .basics-grid,
+    .house-teams-grid,
+    .pro-teams-grid,
+    .trivia-grid,
+    .features-grid,
+    .world-locations-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .careers-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .location-content-detailed h2 {
+        font-size: 2rem;
+    }
+
+    .intro-text h2,
+    .intro-box h2,
+    .intro-content-full h2,
+    .intro-text-center h2 {
+        font-size: 2rem;
+    }
+}

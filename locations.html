@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magical Locations - Wizarding World</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="stars"></div>
+    <div class="twinkling"></div>
+    
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="story.html">STORY</a></li>
+                <li><a href="characters.html">CHARACTERS</a></li>
+                <li><a href="spells.html">SPELLS</a></li>
+                <li><a href="potions.html">POTIONS</a></li>
+                <li><a href="creatures.html">CREATURES</a></li>
+                <li><a href="quidditch.html">QUIDDITCH</a></li>
+                <li><a href="locations.html" class="active">LOCATIONS</a></li>
+                <li><a href="gallery.html">GALLERY</a></li>
+                <li><a href="houses.html">HOUSES</a></li>
+            </ul>
+            <div class="designer-credit">DESIGN BY INAAIYA</div>
+        </div>
+    </nav>
+
+    <main class="locations-page">
+        <section class="page-header">
+            <h1 class="page-title">Magical Locations</h1>
+            <p class="page-subtitle">Explore the most enchanting places in the wizarding world</p>
+        </section>
+
+        <section class="locations-intro">
+            <div class="intro-text-center">
+                <h2>A World Hidden in Plain Sight</h2>
+                <p>The magical world exists alongside the Muggle world, hidden by powerful enchantments and ancient magic. From bustling shopping districts to ancient castles, from secret government buildings to cozy villages, these locations form the backbone of wizarding society.</p>
+            </div>
+        </section>
+
+        <section class="location-categories">
+            <div class="category-tabs">
+                <button class="category-tab active" data-category="all">All Locations</button>
+                <button class="category-tab" data-category="hogwarts">Hogwarts</button>
+                <button class="category-tab" data-category="london">London</button>
+                <button class="category-tab" data-category="villages">Villages</button>
+                <button class="category-tab" data-category="government">Government</button>
+                <button class="category-tab" data-category="international">International</button>
+            </div>
+        </section>
+
+        <section class="locations-collection">
+            <div class="location-detailed-card" data-category="hogwarts">
+                <div class="location-main-image hogwarts-castle-img"></div>
+                <div class="location-content-detailed">
+                    <h2>Hogwarts Castle</h2>
+                    <p class="location-region">Scotland, United Kingdom</p>
+                    <p class="location-description">The finest school of witchcraft and wizardry in Britain. Founded over a thousand years ago by Godric Gryffindor, Helga Hufflepuff, Rowena Ravenclaw, and Salazar Slytherin. The castle has 142 staircases, countless rooms, and is protected by numerous enchantments.</p>
+                    
+                    <div class="location-features">
+                        <h3>Notable Areas:</h3>
+                        <div class="features-grid">
+                            <div class="feature-item">
+                                <h4>The Great Hall</h4>
+                                <p>Four long house tables, staff table, enchanted ceiling reflecting the sky outside. Site of the Sorting Ceremony and all major feasts.</p>
+                            </div>
+                            <div class="feature-item">
+                                <h4>The Library</h4>
+                                <p>Tens of thousands of books on thousands of shelves. Includes a Restricted Section requiring special permission to access.</p>
+                            </div>
+                            <div class="feature-item">
+                                <h4>Room of Requirement</h4>
+                                <p>Magical room that only appears when someone is in great need. Transforms to meet the specific needs of the seeker.</p>
+                            </div>
+                            <div class="feature-item">
+                                <h4>Chamber of Secrets</h4>
+                                <p>Hidden chamber built by Salazar Slytherin, accessible only through Parseltongue. Once housed a deadly Basilisk.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="location-facts">
+                        <h3>Interesting Facts:</h3>
+                        <ul>
+                            <li>The castle is unplottable and hidden from Muggles</li>
+                            <li>Technology doesn't work due to high magical interference</li>
+                            <li>Portraits can move between frames and communicate</li>
+                            <li>The castle seems to have some level of sentience</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="location-detailed-card" data-category="london">
+                <div class="location-main-image diagon-alley-img"></div>
+                <div class="location-content-detailed">
+                    <h2>Diagon Alley</h2>
+                    <p class="location-region">London, United Kingdom</p>
+                    <p class="location-description">The primary shopping district for British wizards and witches. Accessed through the Leaky Cauldron pub by tapping a specific brick in the back wall. Contains everything a witch or wizard needs, from wands to cauldrons to spell books.</p>
+                    
+                    <div class="location-features">
+                        <h3>Famous Shops:</h3>
+                        <div class="features-grid">
+                            <div class="feature-item">
+                                <h4>Ollivanders Wand Shop</h4>
+                                <p>"Makers of Fine Wands since 382 BC." Every Ollivander wand has a core of a powerful magical substance.</p>
+                            </div>
+                            <div class="feature-item">
+                                <h4>Gringotts Wizarding Bank</h4>
+                                <p>Run by goblins, the only wizarding bank in Britain. Hundreds of vaults deep underground, guarded by dragons and curses.</p>
+                            </div>
+                            <div class="feature-item">
+                                <h4>Flourish and Blotts</h4>
+                                <p>Bookshop selling spell books, textbooks, and magical literature. Sometimes hosts book signings by famous authors.</p>
+                            </div>
+                            <div class="feature-item">
+                                <h4>Weasleys' Wizard Wheezes</h4>
+                                <p>Joke shop run by Fred and George Weasley. Sells trick wands, Skiving Snackboxes, and other magical pranks.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="location-facts">
+                        <h3>Interesting Facts:</h3>
+                        <ul>
+                            <li>Knockturn Alley is a dark and dangerous neighboring street</li>
+                            <li>The street is protected by numerous anti-Muggle wards</li>
+                            <li>Gringotts has never been successfully robbed (until Harry, Ron & Hermione)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="location-detailed-card" data-category="villages">
+                <div class="location-main-image hogsmeade-img"></div>
+                <div class="location-content-detailed">
+                    <h2>Hogsmeade Village</h2>
+                    <p class="location-region">Scotland, United Kingdom</p>
+                    <p class="location-description">The only entirely wizarding village in Britain. Founded over a thousand years ago. Hogwarts students from third year onwards are allowed to visit on selected weekends. Accessible from Hogwarts via a secret passage or by carriage.</p>
+                    
+                    <div class="location-features">
+                        <h3>Popular Establishments:</h3>
+                        <div class="features-grid">
+                            <div class="feature-item">
+                                <h4>The Three Broomsticks</h4>
+                                <p>Popular pub run by Madam Rosmerta. Famous for hot Butterbeer, Firewhisky, and gillywater.</p>
+                            </div>
+                            <div class="feature-item">
+                                <h4>Honeydukes</h4>
+                                <p>Sweet shop selling Chocolate Frogs, Bertie Bott's Every Flavour Beans, Fizzing Whizzbees, and more.</p>
+                            </div>
+                            <div class="feature-item">
+                                <h4>Zonko's Joke Shop</h4>
+                                <p>Sells magical jokes and tricks. Eventually went out of business, unable to compete with Weasleys' Wizard Wheezes.</p>
+                            </div>
+                            <div class="feature-item">
+                                <h4>Shrieking Shack</h4>
+                                <p>Supposedly the most haunted building in Britain. Actually used by Remus Lupin for werewolf transformations.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="location-detailed-card" data-category="government">
+                <div class="location-main-image ministry-img"></div>
+                <div class="location-content-detailed">
+                    <h2>Ministry of Magic</h2>
+                    <p class="location-region">London, United Kingdom</p>
+                    <p class="location-description">The governing body of the magical community in Britain. Located underground beneath London. Accessible via visitor's entrance (disguised phone booth) or by Floo Network. Houses various departments regulating magical society.</p>
+                    
+                    <div class="location-features">
+                        <h3>Major Departments:</h3>
+                        <div class="features-grid">
+                            <div class="feature-item">
+                                <h4>Department of Magical Law Enforcement</h4>
+                                <p>Largest department. Includes Auror Office, Improper Use of Magic Office, and Wizengamot Administration Services.</p>
+                            </div>
+                            <div class="feature-item">
+                                <h4>Department of Mysteries</h4>
+                                <p>Top-secret department studying time, space, thought, death, and love. Employees are called "Unspeakables."</p>
+                            </div>
+                            <div class="feature-item">
+                                <h4>Department for the Regulation and Control of Magical Creatures</h4>
+                                <p>Oversees interactions between wizards and magical creatures, beings, and spirits.</p>
+                            </div>
+                            <div class="feature-item">
+                                <h4>Department of Magical Games and Sports</h4>
+                                <p>Regulates magical sports, games, and leisure activities. Includes the British and Irish Quidditch League Headquarters.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="location-facts">
+                        <h3>Interesting Facts:</h3>
+                        <ul>
+                            <li>The Atrium features the Fountain of Magical Brethren</li>
+                            <li>Level 9 houses the Department of Mysteries</li>
+                            <li>Level 10 contains the courtrooms</li>
+                            <li>Connected to Azkaban via special transportation</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="location-detailed-card" data-category="government">
+                <div class="location-main-image azkaban-img"></div>
+                <div class="location-content-detailed">
+                    <h2>Azkaban Prison</h2>
+                    <p class="location-region">North Sea, United Kingdom</p>
+                    <p class="location-description">The wizarding prison, fortress-like structure on an island in the North Sea. Guarded by Dementors until after the Second Wizarding War. Holds the wizarding world's most dangerous criminals. Escape is considered impossible.</p>
+                    
+                    <div class="location-facts">
+                        <h3>Dark History:</h3>
+                        <ul>
+                            <li>Originally built by dark wizard Ekrizdis in the 15th century</li>
+                            <li>Concealment charms hid it until Ekrizdis's death</li>
+                            <li>Ministry took control in 1718</li>
+                            <li>Dementors feed on prisoners' happiness, driving many insane</li>
+                            <li>Sirius Black was the first known person to escape (1993)</li>
+                            <li>Barty Crouch Jr. also escaped with his mother's help</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="location-detailed-card" data-category="london">
+                <div class="location-main-image platform-img"></div>
+                <div class="location-content-detailed">
+                    <h2>Platform 9¾</h2>
+                    <p class="location-region">King's Cross Station, London</p>
+                    <p class="location-description">The secret platform from which the Hogwarts Express departs. Located between platforms 9 and 10 at King's Cross Station. Accessible by walking through the barrier between the two platforms. Hidden from Muggles by magic.</p>
+                    
+                    <div class="location-facts">
+                        <h3>The Hogwarts Express:</h3>
+                        <ul>
+                            <li>Scarlet steam engine departing at 11:00 AM on September 1st</li>
+                            <li>Journey takes most of the day from London to Scotland</li>
+                            <li>Trolley witch sells magical sweets and snacks</li>
+                            <li>Compartments allow students to socialize</li>
+                            <li>Has been in service since 1827</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="location-detailed-card" data-category="international">
+                <div class="location-main-image beauxbatons-img"></div>
+                <div class="location-content-detailed">
+                    <h2>Beauxbatons Academy</h2>
+                    <p class="location-region">Pyrenees Mountains, France</p>
+                    <p class="location-description">French wizarding school, housed in a beautiful palace. Known for producing accomplished witches and wizards. Students arrived at Hogwarts for the Triwizard Tournament in a powder-blue carriage pulled by Abraxan horses.</p>
+                    
+                    <div class="location-facts">
+                        <h3>Notable Features:</h3>
+                        <ul>
+                            <li>Headmistress: Olympe Maxime (half-giantess)</li>
+                            <li>Emphasis on elegance and refinement</li>
+                            <li>Students wear silk uniforms</li>
+                            <li>Famous alumni include Fleur Delacour</li>
+                            <li>Rival school to Hogwarts and Durmstrang</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="location-detailed-card" data-category="international">
+                <div class="location-main-image durmstrang-img"></div>
+                <div class="location-content-detailed">
+                    <h2>Durmstrang Institute</h2>
+                    <p class="location-region">Northern Europe (exact location unknown)</p>
+                    <p class="location-description">Wizarding school with a darker reputation. Known to accept students from various countries and to have taught the Dark Arts at some periods. Arrived at Hogwarts for the Triwizard Tournament in a ship that rose from the Black Lake.</p>
+                    
+                    <div class="location-facts">
+                        <h3>Notable Features:</h3>
+                        <ul>
+                            <li>Headmaster: Igor Karkaroff (former Death Eater)</li>
+                            <li>Location kept secret even from students</li>
+                            <li>Does not admit Muggle-borns</li>
+                            <li>Famous alumni include Viktor Krum and Gellert Grindelwald</li>
+                            <li>Emphasis on martial magic and dueling</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="location-detailed-card" data-category="villages">
+                <div class="location-main-image godrics-img"></div>
+                <div class="location-content-detailed">
+                    <h2>Godric's Hollow</h2>
+                    <p class="location-region">West Country, England</p>
+                    <p class="location-description">Village where Godric Gryffindor was born. Home to many notable wizarding families. The Potter family lived here when they were attacked by Voldemort. Also birthplace of Albus Dumbledore and resting place of Ariana Dumbledore and Kendra Dumbledore.</p>
+                    
+                    <div class="location-facts">
+                        <h3>Historical Significance:</h3>
+                        <ul>
+                            <li>Site of the Potters' murder and Voldemort's downfall</li>
+                            <li>The destroyed Potter house remains as a monument</li>
+                            <li>Church graveyard contains many wizarding graves</li>
+                            <li>Bathilda Bagshot lived here (author of "A History of Magic")</li>
+                            <li>Mix of Muggle and magical residents</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="location-detailed-card" data-category="london">
+                <div class="location-main-image grimmauld-img"></div>
+                <div class="location-content-detailed">
+                    <h2>12 Grimmauld Place</h2>
+                    <p class="location-region">London, United Kingdom</p>
+                    <p class="location-description">Ancestral home of the Black family. Hidden between numbers 11 and 13, visible only to those told the secret by the Secret-Keeper. Served as headquarters for the Order of the Phoenix during both wizarding wars. Harry inherited it from Sirius Black.</p>
+                    
+                    <div class="location-facts">
+                        <h3>Dark Features:</h3>
+                        <ul>
+                            <li>Portrait of Walburga Black screams at "blood traitors"</li>
+                            <li>House-elf Kreacher served the Black family</li>
+                            <li>Contains many dark artifacts and cursed objects</li>
+                            <li>Protected by numerous enchantments and curses</li>
+                            <li>Eventually passed to Teddy Lupin through Harry</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="location-detailed-card" data-category="villages">
+                <div class="location-main-image burrow-img"></div>
+                <div class="location-content-detailed">
+                    <h2>The Burrow</h2>
+                    <p class="location-region">Devon, England</p>
+                    <p class="location-description">Home of the Weasley family. A ramshackle but cozy multi-story house that looks like it's held together by magic (because it is). Surrounded by countryside and a garden with gnomes. Represents warmth, family, and acceptance in Harry's life.</p>
+                    
+                    <div class="location-facts">
+                        <h3>Charming Chaos:</h3>
+                        <ul>
+                            <li>Several stories tall, each added by magic</li>
+                            <li>Kitchen is the heart of the home with large fireplace</li>
+                            <li>Ghoul lives in the attic</li>
+                            <li>Clock shows family members' locations instead of time</li>
+                            <li>Protected by various enchantments after Voldemort's return</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="wizarding-world-map">
+            <h2 class="section-title">Explore the Wizarding World</h2>
+            <p class="map-description">These are just a few of the countless magical locations throughout the world. From the Salem Witches' Institute in America to Mahoutokoro in Japan, magical communities exist across every continent, each with their own traditions, schools, and meeting places.</p>
+            <div class="world-locations-grid">
+                <div class="world-location">
+                    <h4>🇺🇸 United States</h4>
+                    <p>Ilvermorny School of Witchcraft and Wizardry, MACUSA Headquarters</p>
+                </div>
+                <div class="world-location">
+                    <h4>🇯🇵 Japan</h4>
+                    <p>Mahoutokoro School of Magic</p>
+                </div>
+                <div class="world-location">
+                    <h4>🇧🇷 Brazil</h4>
+                    <p>Castelobruxo School</p>
+                </div>
+                <div class="world-location">
+                    <h4>🇷🇺 Russia</h4>
+                    <p>Koldovstoretz School</p>
+                </div>
+                <div class="world-location">
+                    <h4>🇦🇺 Australia</h4>
+                    <p>Multiple magical communities</p>
+                </div>
+                <div class="world-location">
+                    <h4>🇪🇬 Egypt</h4>
+                    <p>Ancient magical sites, Curse-Breaking locations</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Hogwarts School</h4>
+                <p>of Witchcraft and Wizardry</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="story.html">About</a></li>
+                    <li><a href="characters.html">Characters</a></li>
+                    <li><a href="spells.html">Spells</a></li>
+                    <li><a href="potions.html">Potions</a></li>
+                    <li><a href="locations.html">Locations</a></li>
+                    <li><a href="houses.html">Houses</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Connect</h4>
+                <p>Join the magical community</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Wizarding World. All rights reserved. Design by INAAIYA</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Potions - Wizarding World</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="stars"></div>
+    <div class="twinkling"></div>
+    
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="story.html">STORY</a></li>
+                <li><a href="characters.html">CHARACTERS</a></li>
+                <li><a href="spells.html">SPELLS</a></li>
+                <li><a href="potions.html" class="active">POTIONS</a></li>
+                <li><a href="creatures.html">CREATURES</a></li>
+                <li><a href="quidditch.html">QUIDDITCH</a></li>
+                <li><a href="locations.html">LOCATIONS</a></li>
+                <li><a href="gallery.html">GALLERY</a></li>
+                <li><a href="houses.html">HOUSES</a></li>
+            </ul>
+            <div class="designer-credit">DESIGN BY NURANAJAFAR</div>
+        </div>
+    </nav>
+
+    <main class="potions-page">
+        <section class="page-header">
+            <h1 class="page-title">The Art of Potion Making</h1>
+            <p class="page-subtitle">Brew the most powerful magical concoctions</p>
+        </section>
+
+        <section class="potions-intro">
+            <div class="intro-content">
+                <div class="intro-text">
+                    <h2>Master the Subtle Science</h2>
+                    <p>Potion-making is a subtle science and exact art. It requires patience, precision, and a steady hand. A slight change in temperature, timing, or ingredient quality can mean the difference between a powerful elixir and a dangerous disaster.</p>
+                    <p>As Professor Snape once said: "I can teach you how to bottle fame, brew glory, even stopper death—if you aren't as big a bunch of dunderheads as I usually have to teach."</p>
+                </div>
+                <div class="cauldron-animation">
+                    <div class="cauldron">
+                        <div class="bubbles"></div>
+                        <div class="steam"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="potion-filter-section">
+            <div class="filter-tabs">
+                <button class="filter-tab active" data-category="all">All Potions</button>
+                <button class="filter-tab" data-category="healing">Healing</button>
+                <button class="filter-tab" data-category="enhancement">Enhancement</button>
+                <button class="filter-tab" data-category="transformation">Transformation</button>
+                <button class="filter-tab" data-category="poisonous">Poisonous</button>
+                <button class="filter-tab" data-category="love">Love & Luck</button>
+            </div>
+            <div class="search-box">
+                <input type="text" id="potionSearch" placeholder="Search potions...">
+            </div>
+        </section>
+
+        <section class="potions-collection">
+            <div class="potions-grid">
+                <div class="potion-card" data-category="healing">
+                    <div class="potion-vial healing-vial">
+                        <div class="liquid"></div>
+                        <div class="glow"></div>
+                    </div>
+                    <div class="potion-details">
+                        <h3>Skele-Gro</h3>
+                        <span class="potion-type healing-type">Healing Potion</span>
+                        <p class="potion-effect">Regrows bones</p>
+                        <p class="potion-description">An extremely painful potion that regrows bones. Takes several hours to work completely. Harry Potter famously had to regrow all the bones in his arm after a misguided healing attempt.</p>
+                        <div class="ingredients-list">
+                            <h4>Key Ingredients:</h4>
+                            <ul>
+                                <li>🌿 Scarab beetles</li>
+                                <li>🌿 Puffer-fish eyes</li>
+                                <li>🌿 Chinese Chomping Cabbage</li>
+                            </ul>
+                        </div>
+                        <div class="brewing-info">
+                            <span>⏱️ Brewing Time: 2 hours</span>
+                            <span>📊 Difficulty: Advanced</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="potion-card" data-category="transformation">
+                    <div class="potion-vial transformation-vial">
+                        <div class="liquid"></div>
+                        <div class="glow"></div>
+                    </div>
+                    <div class="potion-details">
+                        <h3>Polyjuice Potion</h3>
+                        <span class="potion-type transformation-type">Transformation</span>
+                        <p class="potion-effect">Allows drinker to assume another person's form</p>
+                        <p class="potion-description">One of the most complicated potions in existence. Requires a month to brew and contains incredibly rare ingredients. The drinker assumes the physical form of another person for exactly one hour.</p>
+                        <div class="ingredients-list">
+                            <h4>Key Ingredients:</h4>
+                            <ul>
+                                <li>🌿 Lacewing flies (stewed 21 days)</li>
+                                <li>🌿 Leeches</li>
+                                <li>🌿 Powdered bicorn horn</li>
+                                <li>🌿 Knotgrass</li>
+                                <li>🌿 Fluxweed (picked at full moon)</li>
+                                <li>🌿 Shredded Boomslang skin</li>
+                                <li>🌿 Hair/nail of person to transform into</li>
+                            </ul>
+                        </div>
+                        <div class="brewing-info">
+                            <span>⏱️ Brewing Time: 1 month</span>
+                            <span>📊 Difficulty: Expert</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="potion-card" data-category="enhancement">
+                    <div class="potion-vial enhancement-vial">
+                        <div class="liquid"></div>
+                        <div class="glow"></div>
+                    </div>
+                    <div class="potion-details">
+                        <h3>Felix Felicis</h3>
+                        <span class="potion-type enhancement-type">Luck Potion</span>
+                        <p class="potion-effect">Makes drinker lucky in all endeavors</p>
+                        <p class="potion-description">Also known as "Liquid Luck," this potion grants the drinker extraordinary luck for a period of time. Extremely difficult to brew and disastrous if brewed incorrectly. Banned in organized competitions and exams.</p>
+                        <div class="ingredients-list">
+                            <h4>Key Ingredients:</h4>
+                            <ul>
+                                <li>🌿 Ashwinder egg</li>
+                                <li>🌿 Squill bulb</li>
+                                <li>🌿 Murtlap tentacles</li>
+                                <li>🌿 Tincture of thyme</li>
+                                <li>🌿 Occamy eggshell</li>
+                                <li>🌿 Powdered common rue</li>
+                            </ul>
+                        </div>
+                        <div class="brewing-info">
+                            <span>⏱️ Brewing Time: 6 months</span>
+                            <span>📊 Difficulty: Expert</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="potion-card" data-category="love">
+                    <div class="potion-vial love-vial">
+                        <div class="liquid"></div>
+                        <div class="glow"></div>
+                    </div>
+                    <div class="potion-details">
+                        <h3>Amortentia</h3>
+                        <span class="potion-type love-type">Love Potion</span>
+                        <p class="potion-effect">The most powerful love potion in existence</p>
+                        <p class="potion-description">Causes a powerful infatuation or obsession in the drinker. Recognizable by its distinctive mother-of-pearl sheen and spiraling steam. Smells different to each person according to what attracts them.</p>
+                        <div class="ingredients-list">
+                            <h4>Key Ingredients:</h4>
+                            <ul>
+                                <li>🌿 Ashwinder eggs</li>
+                                <li>🌿 Rose thorns</li>
+                                <li>🌿 Peppermint</li>
+                                <li>🌿 Powdered moonstone</li>
+                                <li>🌿 Pearl dust</li>
+                            </ul>
+                        </div>
+                        <div class="brewing-info">
+                            <span>⏱️ Brewing Time: 3 days</span>
+                            <span>📊 Difficulty: Advanced</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="potion-card" data-category="poisonous">
+                    <div class="potion-vial poison-vial">
+                        <div class="liquid"></div>
+                        <div class="glow"></div>
+                    </div>
+                    <div class="potion-details">
+                        <h3>Veritaserum</h3>
+                        <span class="potion-type poison-type">Truth Serum</span>
+                        <p class="potion-effect">Forces drinker to tell the truth</p>
+                        <p class="potion-description">A powerful truth potion. Three drops are enough to force the drinker to reveal their deepest secrets. Colorless, odorless, and tasteless. Use is strictly controlled by the Ministry of Magic.</p>
+                        <div class="ingredients-list">
+                            <h4>Key Ingredients:</h4>
+                            <ul>
+                                <li>🌿 Jobberknoll feathers</li>
+                                <li>🌿 Essence of belladonna</li>
+                                <li>🌿 Salamander blood</li>
+                            </ul>
+                        </div>
+                        <div class="brewing-info">
+                            <span>⏱️ Brewing Time: Full lunar cycle (28 days)</span>
+                            <span>📊 Difficulty: Expert</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="potion-card" data-category="healing">
+                    <div class="potion-vial healing-vial">
+                        <div class="liquid"></div>
+                        <div class="glow"></div>
+                    </div>
+                    <div class="potion-details">
+                        <h3>Pepperup Potion</h3>
+                        <span class="potion-type healing-type">Healing Potion</span>
+                        <p class="potion-effect">Cures the common cold</p>
+                        <p class="potion-description">A simple but effective remedy for common ailments. The drinker's ears emit steam for several hours after consumption. Commonly administered by Madam Pomfrey in the Hospital Wing.</p>
+                        <div class="ingredients-list">
+                            <h4>Key Ingredients:</h4>
+                            <ul>
+                                <li>🌿 Bicorn horn</li>
+                                <li>🌿 Mandrake root</li>
+                                <li>🌿 Jewelweed</li>
+                            </ul>
+                        </div>
+                        <div class="brewing-info">
+                            <span>⏱️ Brewing Time: 1 hour</span>
+                            <span>📊 Difficulty: Beginner</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="potion-card" data-category="enhancement">
+                    <div class="potion-vial enhancement-vial">
+                        <div class="liquid"></div>
+                        <div class="glow"></div>
+                    </div>
+                    <div class="potion-details">
+                        <h3>Draught of Living Death</h3>
+                        <span class="potion-type enhancement-type">Sleeping Draught</span>
+                        <p class="potion-effect">Induces a death-like slumber</p>
+                        <p class="potion-description">An extremely powerful sleeping potion that can put the drinker into a deep, death-like sleep. One of the most complex potions taught at Hogwarts. Small errors in preparation can be fatal.</p>
+                        <div class="ingredients-list">
+                            <h4>Key Ingredients:</h4>
+                            <ul>
+                                <li>🌿 Powdered root of asphodel</li>
+                                <li>🌿 Infusion of wormwood</li>
+                                <li>🌿 Valerian roots</li>
+                                <li>🌿 Sopophorous bean</li>
+                            </ul>
+                        </div>
+                        <div class="brewing-info">
+                            <span>⏱️ Brewing Time: 4 hours</span>
+                            <span>📊 Difficulty: Advanced</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="potion-card" data-category="transformation">
+                    <div class="potion-vial transformation-vial">
+                        <div class="liquid"></div>
+                        <div class="glow"></div>
+                    </div>
+                    <div class="potion-details">
+                        <h3>Wolfsbane Potion</h3>
+                        <span class="potion-type transformation-type">Control Potion</span>
+                        <p class="potion-effect">Allows werewolves to keep their mind during transformation</p>
+                        <p class="potion-description">Invented by Damocles Belby. Allows werewolves to retain their human mind during full moon transformations. Extremely complex and must be taken daily leading up to the full moon. Tastes horrible.</p>
+                        <div class="ingredients-list">
+                            <h4>Key Ingredients:</h4>
+                            <ul>
+                                <li>🌿 Wolfsbane (Aconitum)</li>
+                                <li>🌿 Powdered silver</li>
+                                <li>🌿 Moonstone</li>
+                                <li>🌿 Various secret ingredients</li>
+                            </ul>
+                        </div>
+                        <div class="brewing-info">
+                            <span>⏱️ Brewing Time: 7 days</span>
+                            <span>📊 Difficulty: Expert</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="potion-card" data-category="enhancement">
+                    <div class="potion-vial enhancement-vial">
+                        <div class="liquid"></div>
+                        <div class="glow"></div>
+                    </div>
+                    <div class="potion-details">
+                        <h3>Wit-Sharpening Potion</h3>
+                        <span class="potion-type enhancement-type">Mental Enhancement</span>
+                        <p class="potion-effect">Increases concentration and mental clarity</p>
+                        <p class="potion-description">Enhances the drinker's cognitive abilities and mental acuity. Popular among students studying for exams. Must be brewed carefully as overdose can cause dangerous side effects.</p>
+                        <div class="ingredients-list">
+                            <h4>Key Ingredients:</h4>
+                            <ul>
+                                <li>🌿 Ground scarab beetles</li>
+                                <li>🌿 Ginger root</li>
+                                <li>🌿 Armadillo bile</li>
+                            </ul>
+                        </div>
+                        <div class="brewing-info">
+                            <span>⏱️ Brewing Time: 2 hours</span>
+                            <span>📊 Difficulty: Intermediate</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="potion-card" data-category="healing">
+                    <div class="potion-vial healing-vial">
+                        <div class="liquid"></div>
+                        <div class="glow"></div>
+                    </div>
+                    <div class="potion-details">
+                        <h3>Mandrake Restorative Draught</h3>
+                        <span class="potion-type healing-type">Restorative Potion</span>
+                        <p class="potion-effect">Restores petrified victims to their original state</p>
+                        <p class="potion-description">Made from mature Mandrakes. Can restore victims who have been petrified or transfigured. The Mandrakes must be fully grown, which takes several months, making this potion very time-sensitive to prepare.</p>
+                        <div class="ingredients-list">
+                            <h4>Key Ingredients:</h4>
+                            <ul>
+                                <li>🌿 Mature Mandrake roots (stewed)</li>
+                                <li>🌿 Water</li>
+                                <li>🌿 Various supporting herbs</li>
+                            </ul>
+                        </div>
+                        <div class="brewing-info">
+                            <span>⏱️ Brewing Time: 3 hours (+ months for Mandrake growth)</span>
+                            <span>📊 Difficulty: Intermediate</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="potion-card" data-category="poisonous">
+                    <div class="potion-vial poison-vial">
+                        <div class="liquid"></div>
+                        <div class="glow"></div>
+                    </div>
+                    <div class="potion-details">
+                        <h3>Elixir to Induce Euphoria</h3>
+                        <span class="potion-type poison-type">Mood Potion</span>
+                        <p class="potion-effect">Induces a sense of inexplicable happiness</p>
+                        <p class="potion-description">Creates feelings of euphoria in the drinker. A sprig of peppermint counteracts side effects of excessive singing and nose-tweaking. Requires precise stirring and careful addition of shrivelfigs.</p>
+                        <div class="ingredients-list">
+                            <h4>Key Ingredients:</h4>
+                            <ul>
+                                <li>🌿 Shrivelfigs</li>
+                                <li>🌿 Porcupine quills</li>
+                                <li>🌿 Sopophorous bean</li>
+                                <li>🌿 Wormwood</li>
+                                <li>🌿 Peppermint (to counteract side effects)</li>
+                            </ul>
+                        </div>
+                        <div class="brewing-info">
+                            <span>⏱️ Brewing Time: 2 hours</span>
+                            <span>📊 Difficulty: Intermediate</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="potion-card" data-category="love">
+                    <div class="potion-vial love-vial">
+                        <div class="liquid"></div>
+                        <div class="glow"></div>
+                    </div>
+                    <div class="potion-details">
+                        <h3>Love Potion Antidote</h3>
+                        <span class="potion-type love-type">Antidote</span>
+                        <p class="potion-effect">Reverses effects of love potions</p>
+                        <p class="potion-description">Neutralizes the effects of any love potion. Essential knowledge for any potioneer, as love potions are commonly misused by students. Works on all strengths of love potions, from mild crushes to Amortentia.</p>
+                        <div class="ingredients-list">
+                            <h4>Key Ingredients:</h4>
+                            <ul>
+                                <li>🌿 Wiggentree bark</li>
+                                <li>🌿 Mistletoe berries</li>
+                                <li>🌿 Castor oil</li>
+                                <li>🌿 Extract of gurdyroot</li>
+                            </ul>
+                        </div>
+                        <div class="brewing-info">
+                            <span>⏱️ Brewing Time: 1 hour</span>
+                            <span>📊 Difficulty: Intermediate</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="potion-brewing-guide">
+            <h2 class="section-title">Essential Brewing Techniques</h2>
+            <div class="techniques-grid">
+                <div class="technique-card">
+                    <div class="technique-icon">🔥</div>
+                    <h3>Temperature Control</h3>
+                    <p>Maintaining the correct temperature is crucial. Too hot and you'll burn delicate ingredients; too cold and they won't release their magical properties properly.</p>
+                </div>
+                <div class="technique-card">
+                    <div class="technique-icon">⏱️</div>
+                    <h3>Timing Precision</h3>
+                    <p>Many potions require exact timing for adding ingredients. Even a few seconds off can ruin hours of work. Use a reliable hourglass or timer.</p>
+                </div>
+                <div class="technique-card">
+                    <div class="technique-icon">🥄</div>
+                    <h3>Stirring Direction</h3>
+                    <p>Clockwise vs. counter-clockwise stirring can completely change a potion's properties. Always follow instructions precisely and count your stirs.</p>
+                </div>
+                <div class="technique-card">
+                    <div class="technique-icon">🌙</div>
+                    <h3>Lunar Phases</h3>
+                    <p>Some ingredients must be harvested during specific moon phases, and certain potions can only be brewed under particular lunar conditions.</p>
+                </div>
+                <div class="technique-card">
+                    <div class="technique-icon">⚗️</div>
+                    <h3>Ingredient Preparation</h3>
+                    <p>Chopping, crushing, grinding—each method releases magical properties differently. Proper preparation is half the battle in potion-making.</p>
+                </div>
+                <div class="technique-card">
+                    <div class="technique-icon">✨</div>
+                    <h3>Color Changes</h3>
+                    <p>Watch for color transitions—they indicate chemical and magical reactions. The right color at the right time confirms you're on track.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="famous-potioneers">
+            <h2 class="section-title">Famous Potioneers</h2>
+            <div class="potioneers-grid">
+                <div class="potioneer-card">
+                    <div class="potioneer-image snape-img"></div>
+                    <h3>Severus Snape</h3>
+                    <p class="potioneer-title">Potions Master at Hogwarts</p>
+                    <p>Former Head of Slytherin and one of the most skilled Potioneers of his generation. Invented Wolfsbane Potion improvements and created his own spells.</p>
+                </div>
+                <div class="potioneer-card">
+                    <div class="potioneer-image slughorn-img"></div>
+                    <h3>Horace Slughorn</h3>
+                    <p class="potioneer-title">Former Potions Master</p>
+                    <p>Expert potioneer and collector of talented students. Known for his skill with Felix Felicis and his "Slug Club" of promising witches and wizards.</p>
+                </div>
+                <div class="potioneer-card">
+                    <div class="potioneer-image flamel-img"></div>
+                    <h3>Nicolas Flamel</h3>
+                    <p class="potioneer-title">Alchemist & Creator</p>
+                    <p>Created the legendary Philosopher's Stone, which produces the Elixir of Life. Lived to be over 600 years old thanks to his alchemical mastery.</p>
+                </div>
+                <div class="potioneer-card">
+                    <div class="potioneer-image belby-img"></div>
+                    <h3>Damocles Belby</h3>
+                    <p class="potioneer-title">Inventor</p>
+                    <p>Invented the Wolfsbane Potion, which allows werewolves to retain their human minds during transformation. Received Order of Merlin for his work.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="safety-warning">
+            <div class="warning-content">
+                <h2>⚠️ Potion Safety Guidelines</h2>
+                <ul>
+                    <li>Never leave a potion unattended while brewing</li>
+                    <li>Always use proper protective equipment (gloves, goggles, dragon-hide apron)</li>
+                    <li>Label all ingredients clearly to avoid dangerous mix-ups</li>
+                    <li>Keep antidotes readily available in your potions laboratory</li>
+                    <li>Never consume an unidentified potion</li>
+                    <li>Dispose of failed potions properly—never pour them down regular drains</li>
+                    <li>Study theoretical knowledge before attempting practical brewing</li>
+                    <li>Work in a well-ventilated area; some fumes are toxic</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Hogwarts School</h4>
+                <p>of Witchcraft and Wizardry</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="story.html">About</a></li>
+                    <li><a href="characters.html">Characters</a></li>
+                    <li><a href="spells.html">Spells</a></li>
+                    <li><a href="potions.html">Potions</a></li>
+                    <li><a href="houses.html">Houses</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Connect</h4>
+                <p>Join the magical community</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Wizarding World. All rights reserved. Design by INAAIYA</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

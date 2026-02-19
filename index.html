@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to the Wizarding World - Hogwarts</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="stars"></div>
+    <div class="twinkling"></div>
+    
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="active">HOME</a></li>
+                <li><a href="story.html">STORY</a></li>
+                <li><a href="characters.html">CHARACTERS</a></li>
+                <li><a href="spells.html">SPELL</a></li>
+                <li><a href="gallery.html">GALLERY</a></li>
+                <li><a href="houses.html">HOUSES</a></li>
+            </ul>
+            <div class="designer-credit">DESIGN BY NURANAJAFAR</div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="welcome-text">Welcome to</span>
+                        <span class="main-title">the Wizarding World</span>
+                    </h1>
+                    <p class="hero-description">
+                        Discover the magic of Hogwarts,<br>
+                        spells, and enchanted stories.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="spells.html" class="btn btn-primary">Explore spells</a>
+                        <a href="characters.html" class="btn btn-secondary">Meet the Wizard</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="wand-glow"></div>
+                    <div class="floating-particles"></div>
+                </div>
+            </div>
+
+            <div class="stats-container">
+                <div class="stat-item">
+                    <div class="stat-number" data-target="4">0</div>
+                    <div class="stat-label">Houses</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="220">0</div>
+                    <div class="stat-label">Spells</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="1000">0</div>
+                    <div class="stat-label">Characters</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="character-highlight">
+            <div class="section-header">
+                <h2 class="section-title">Character Highlight</h2>
+                <div class="sort-filter">
+                    <select id="characterSort">
+                        <option value="">Sort by</option>
+                        <option value="name">Name</option>
+                        <option value="house">House</option>
+                        <option value="year">Year</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="characters-grid">
+                <div class="character-card">
+                    <div class="character-image-container">
+                        <div class="character-overlay"></div>
+                    </div>
+                    <div class="character-info">
+                        <h3 class="character-name">Harry Potter</h3>
+                        <a href="characters.html" class="view-profile-btn">View Profile</a>
+                    </div>
+                </div>
+                <div class="character-card">
+                    <div class="character-image-container">
+                        <div class="character-overlay"></div>
+                    </div>
+                    <div class="character-info">
+                        <h3 class="character-name">Draco Malfoy</h3>
+                        <a href="characters.html" class="view-profile-btn">View Profile</a>
+                    </div>
+                </div>
+                <div class="character-card">
+                    <div class="character-image-container">
+                        <div class="character-overlay"></div>
+                    </div>
+                    <div class="character-info">
+                        <h3 class="character-name">Luna Lovegood</h3>
+                        <a href="characters.html" class="view-profile-btn">View Profile</a>
+                    </div>
+                </div>
+                <div class="character-card">
+                    <div class="character-image-container">
+                        <div class="character-overlay"></div>
+                    </div>
+                    <div class="character-info">
+                        <h3 class="character-name">Cedric Diggory</h3>
+                        <a href="characters.html" class="view-profile-btn">View Profile</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="spells-section">
+            <div class="section-header">
+                <h2 class="section-title">Master the Spells</h2>
+                <div class="sort-filter">
+                    <select id="spellFilter">
+                        <option value="">Filter by</option>
+                        <option value="utility">Utility</option>
+                        <option value="attack">Attack</option>
+                        <option value="defense">Defense</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="spells-grid">
+                <div class="spell-card">
+                    <div class="spell-icon lumos"></div>
+                    <h3 class="spell-name">Lumos</h3>
+                    <p class="spell-type">Illuminate</p>
+                    <p class="spell-category">Support/Utility</p>
+                </div>
+                <div class="spell-card">
+                    <div class="spell-icon expelliarmus"></div>
+                    <h3 class="spell-name">Expelliarmus</h3>
+                    <p class="spell-type">Unbind</p>
+                    <p class="spell-category">Attack/Crowd Control</p>
+                </div>
+                <div class="spell-card">
+                    <div class="spell-icon stupefy"></div>
+                    <h3 class="spell-name">Stupefy</h3>
+                    <p class="spell-type">Nullify</p>
+                    <p class="spell-category">Attack/Offensive</p>
+                </div>
+                <div class="spell-card">
+                    <div class="spell-icon avada"></div>
+                    <h3 class="spell-name">Avada Kedavra</h3>
+                    <p class="spell-type">Annihilate</p>
+                    <p class="spell-category">Attack/Lethal</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="houses-section">
+            <div class="section-header">
+                <h2 class="section-title">Hogwarts Houses</h2>
+                <div class="sort-filter">
+                    <select id="houseFilter">
+                        <option value="">Books</option>
+                        <option value="articles">Articles</option>
+                        <option value="movies">Movies</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="houses-grid">
+                <div class="house-card gryffindor">
+                    <div class="house-emblem"></div>
+                    <h3 class="house-name">Gryffindor</h3>
+                    <p class="house-trait">Brave and Daring</p>
+                    <p class="house-members">320 Members</p>
+                </div>
+                <div class="house-card slytherin">
+                    <div class="house-emblem"></div>
+                    <h3 class="house-name">Slytherin</h3>
+                    <p class="house-trait">Cunning and Ambitious</p>
+                    <p class="house-members">280 Members</p>
+                </div>
+                <div class="house-card ravenclaw">
+                    <div class="house-emblem"></div>
+                    <h3 class="house-name">Ravenclaw</h3>
+                    <p class="house-trait">Wise and Creative</p>
+                    <p class="house-members">250 Members</p>
+                </div>
+                <div class="house-card hufflepuff">
+                    <div class="house-emblem"></div>
+                    <h3 class="house-name">Hufflepuff</h3>
+                    <p class="house-trait">Loyal and Patient</p>
+                    <p class="house-members">270 Members</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Hogwarts School</h4>
+                <p>of Witchcraft and Wizardry</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="story.html">About</a></li>
+                    <li><a href="characters.html">Characters</a></li>
+                    <li><a href="spells.html">Spells</a></li>
+                    <li><a href="houses.html">Houses</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Connect</h4>
+                <p>Join the magical community</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Wizarding World. All rights reserved. Design by INAAIYA</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

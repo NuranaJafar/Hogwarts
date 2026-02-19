@@ -1,0 +1,1878 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --gryffindor-primary: #740001;
+    --gryffindor-secondary: #D3A625;
+    --slytherin-primary: #1A472A;
+    --slytherin-secondary: #5D5D5D;
+    --ravenclaw-primary: #0E1A40;
+    --ravenclaw-secondary: #946B2D;
+    --hufflepuff-primary: #FFD800;
+    --hufflepuff-secondary: #000000;
+    --dark-bg: #0a0e27;
+    --light-text: #f4f4f4;
+    --gold: #D3A625;
+}
+
+body {
+    font-family: 'Cormorant Garamond', serif;
+    background-color: var(--dark-bg);
+    color: var(--light-text);
+    overflow-x: hidden;
+    position: relative;
+    line-height: 1.6;
+}
+
+.stars, .twinkling {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+    z-index: -1;
+}
+
+.stars {
+    background: #000 url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVQImWNgYGD4DwABBAEAW9JJQQAAAABJRU5ErkJggg==') repeat top center;
+    animation: twinkle 200s linear infinite;
+}
+
+.twinkling {
+    background: transparent url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVQImWP4////fwAJ+wP9CNHoHgAAAABJRU5ErkJggg==') repeat top center;
+    animation: twinkling 100s linear infinite;
+    opacity: 0.3;
+}
+
+@keyframes twinkle {
+    from { background-position: 0 0; }
+    to { background-position: -10000px 5000px; }
+}
+
+@keyframes twinkling {
+    from { background-position: 0 0; }
+    to { background-position: -10000px 5000px; }
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(10, 14, 39, 0.95);
+    backdrop-filter: blur(10px);
+    padding: 1rem 2rem;
+    z-index: 1000;
+    transition: all 0.3s ease;
+    border-bottom: 1px solid rgba(211, 166, 37, 0.3);
+}
+
+.navbar.scrolled {
+    background: rgba(10, 14, 39, 0.98);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.nav-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0.5rem;
+}
+
+.menu-toggle span {
+    width: 25px;
+    height: 2px;
+    background: var(--gold);
+    margin: 3px 0;
+    transition: all 0.3s ease;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.nav-menu li a {
+    font-family: 'Cinzel', serif;
+    color: var(--light-text);
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.nav-menu li a::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--gold);
+    transition: width 0.3s ease;
+}
+
+.nav-menu li a:hover::after,
+.nav-menu li a.active::after {
+    width: 100%;
+}
+
+.nav-menu li a:hover,
+.nav-menu li a.active {
+    color: var(--gold);
+}
+
+.designer-credit {
+    font-family: 'Cinzel', serif;
+    font-size: 0.75rem;
+    color: rgba(244, 244, 244, 0.6);
+    letter-spacing: 1px;
+}
+
+main {
+    margin-top: 80px;
+    min-height: calc(100vh - 80px);
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 4rem 2rem;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+    margin-bottom: 4rem;
+}
+
+.hero-text {
+    animation: fadeInUp 1s ease-out;
+}
+
+.welcome-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.5rem;
+    color: rgba(244, 244, 244, 0.8);
+    display: block;
+    margin-bottom: 1rem;
+}
+
+.main-title {
+    font-family: 'Cinzel', serif;
+    font-size: 4rem;
+    font-weight: 700;
+    color: var(--gold);
+    display: block;
+    line-height: 1.2;
+    text-shadow: 0 0 20px rgba(211, 166, 37, 0.5);
+}
+
+.hero-description {
+    font-size: 1.3rem;
+    margin: 2rem 0;
+    color: rgba(244, 244, 244, 0.9);
+    line-height: 1.8;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.btn {
+    padding: 1rem 2rem;
+    text-decoration: none;
+    font-family: 'Cinzel', serif;
+    font-weight: 600;
+    font-size: 1rem;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    display: inline-block;
+    letter-spacing: 1px;
+}
+
+.btn-primary {
+    background: var(--gold);
+    color: #000;
+    border: 2px solid var(--gold);
+}
+
+.btn-primary:hover {
+    background: transparent;
+    color: var(--gold);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(211, 166, 37, 0.3);
+}
+
+.btn-secondary {
+    background: transparent;
+    color: var(--light-text);
+    border: 2px solid var(--light-text);
+}
+
+.btn-secondary:hover {
+    background: var(--light-text);
+    color: #000;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(244, 244, 244, 0.2);
+}
+
+.hero-image {
+    position: relative;
+    height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.wand-glow {
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, rgba(211, 166, 37, 0.3) 0%, transparent 70%);
+    animation: pulse 3s ease-in-out infinite;
+}
+
+.floating-particles {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); opacity: 0.3; }
+    50% { transform: scale(1.2); opacity: 0.6; }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.stats-container {
+    display: flex;
+    justify-content: space-around;
+    gap: 2rem;
+    margin-top: 4rem;
+}
+
+.stat-item {
+    text-align: center;
+    padding: 2rem;
+    border: 2px solid rgba(211, 166, 37, 0.3);
+    border-radius: 10px;
+    background: rgba(211, 166, 37, 0.05);
+    flex: 1;
+    transition: all 0.3s ease;
+}
+
+.stat-item:hover {
+    transform: translateY(-10px);
+    border-color: var(--gold);
+    background: rgba(211, 166, 37, 0.1);
+    box-shadow: 0 10px 30px rgba(211, 166, 37, 0.2);
+}
+
+.stat-number {
+    font-family: 'Cinzel', serif;
+    font-size: 4rem;
+    font-weight: 700;
+    color: var(--gold);
+    display: block;
+}
+
+.stat-number::after {
+    content: '+';
+}
+
+.stat-label {
+    font-size: 1.2rem;
+    color: var(--light-text);
+    margin-top: 0.5rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.character-highlight,
+.spells-section,
+.houses-section {
+    padding: 6rem 2rem;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 3rem;
+}
+
+.section-title {
+    font-family: 'Cinzel', serif;
+    font-size: 2.5rem;
+    color: var(--gold);
+    position: relative;
+    display: inline-block;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    width: 60%;
+    height: 2px;
+    background: var(--gold);
+}
+
+.sort-filter select {
+    background: rgba(211, 166, 37, 0.1);
+    border: 2px solid rgba(211, 166, 37, 0.3);
+    color: var(--light-text);
+    padding: 0.75rem 2rem;
+    border-radius: 5px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.sort-filter select:hover {
+    border-color: var(--gold);
+    background: rgba(211, 166, 37, 0.2);
+}
+
+.characters-grid,
+.spells-grid,
+.houses-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.character-card,
+.spell-card,
+.house-card {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    overflow: hidden;
+    transition: all 0.4s ease;
+    border: 2px solid transparent;
+    position: relative;
+}
+
+.character-card:hover,
+.spell-card:hover,
+.house-card:hover {
+    transform: translateY(-15px);
+    border-color: var(--gold);
+    box-shadow: 0 15px 40px rgba(211, 166, 37, 0.3);
+}
+
+.character-image-container {
+    height: 350px;
+    background: linear-gradient(to bottom, rgba(10, 14, 39, 0.3), rgba(10, 14, 39, 0.8)),
+                url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 350"><rect fill="%23222" width="400" height="350"/></svg>');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.character-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(10, 14, 39, 0.9), transparent);
+}
+
+.character-info {
+    padding: 1.5rem;
+    text-align: center;
+}
+
+.character-name {
+    font-family: 'Cinzel', serif;
+    font-size: 1.5rem;
+    color: var(--gold);
+    margin-bottom: 1rem;
+}
+
+.view-profile-btn {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    background: transparent;
+    border: 2px solid var(--light-text);
+    color: var(--light-text);
+    text-decoration: none;
+    border-radius: 5px;
+    font-family: 'Cinzel', serif;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+}
+
+.view-profile-btn:hover {
+    background: var(--gold);
+    border-color: var(--gold);
+    color: #000;
+}
+
+.spell-card {
+    padding: 2rem;
+    text-align: center;
+    background: rgba(10, 14, 39, 0.6);
+}
+
+.spell-icon {
+    width: 100px;
+    height: 100px;
+    margin: 0 auto 1.5rem;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3rem;
+    position: relative;
+}
+
+.lumos {
+    background: radial-gradient(circle, rgba(255, 215, 0, 0.3), transparent);
+    animation: glow 2s ease-in-out infinite;
+}
+
+.expelliarmus {
+    background: radial-gradient(circle, rgba(255, 100, 100, 0.3), transparent);
+    animation: glow 2s ease-in-out infinite;
+}
+
+.stupefy {
+    background: radial-gradient(circle, rgba(255, 0, 0, 0.3), transparent);
+    animation: glow 2s ease-in-out infinite;
+}
+
+.avada {
+    background: radial-gradient(circle, rgba(0, 255, 0, 0.3), transparent);
+    animation: glow 2s ease-in-out infinite;
+}
+
+@keyframes glow {
+    0%, 100% { box-shadow: 0 0 20px currentColor; }
+    50% { box-shadow: 0 0 40px currentColor; }
+}
+
+.spell-icon::before {
+    content: '✨';
+    font-size: 3rem;
+}
+
+.spell-name {
+    font-family: 'Cinzel', serif;
+    font-size: 1.5rem;
+    color: var(--gold);
+    margin-bottom: 0.5rem;
+}
+
+.spell-type {
+    font-size: 1rem;
+    color: rgba(244, 244, 244, 0.7);
+    margin-bottom: 0.5rem;
+}
+
+.spell-category {
+    font-size: 0.9rem;
+    color: rgba(244, 244, 244, 0.5);
+}
+
+.house-card {
+    padding: 3rem 2rem;
+    text-align: center;
+    position: relative;
+}
+
+.house-card.gryffindor {
+    background: linear-gradient(135deg, rgba(116, 0, 1, 0.3), rgba(211, 166, 37, 0.2));
+    border-color: var(--gryffindor-secondary);
+}
+
+.house-card.slytherin {
+    background: linear-gradient(135deg, rgba(26, 71, 42, 0.3), rgba(93, 93, 93, 0.2));
+    border-color: var(--slytherin-primary);
+}
+
+.house-card.ravenclaw {
+    background: linear-gradient(135deg, rgba(14, 26, 64, 0.3), rgba(148, 107, 45, 0.2));
+    border-color: var(--ravenclaw-secondary);
+}
+
+.house-card.hufflepuff {
+    background: linear-gradient(135deg, rgba(255, 216, 0, 0.3), rgba(0, 0, 0, 0.5));
+    border-color: var(--hufflepuff-primary);
+}
+
+.house-emblem {
+    width: 120px;
+    height: 120px;
+    margin: 0 auto 1.5rem;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 4rem;
+}
+
+.house-name {
+    font-family: 'Cinzel', serif;
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.house-trait {
+    font-size: 1.2rem;
+    color: rgba(244, 244, 244, 0.8);
+    margin-bottom: 0.5rem;
+}
+
+.house-members {
+    font-size: 1rem;
+    color: rgba(244, 244, 244, 0.6);
+}
+
+.footer {
+    background: rgba(10, 14, 39, 0.95);
+    padding: 3rem 2rem 1rem;
+    margin-top: 4rem;
+    border-top: 2px solid rgba(211, 166, 37, 0.3);
+}
+
+.footer-content {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.footer-section h4 {
+    font-family: 'Cinzel', serif;
+    color: var(--gold);
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+}
+
+.footer-section p {
+    color: rgba(244, 244, 244, 0.7);
+    line-height: 1.8;
+}
+
+.footer-section ul {
+    list-style: none;
+}
+
+.footer-section ul li {
+    margin-bottom: 0.5rem;
+}
+
+.footer-section ul li a {
+    color: rgba(244, 244, 244, 0.7);
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.footer-section ul li a:hover {
+    color: var(--gold);
+    padding-left: 5px;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(211, 166, 37, 0.2);
+    color: rgba(244, 244, 244, 0.5);
+}
+
+.page-header {
+    text-align: center;
+    padding: 4rem 2rem;
+    margin-bottom: 3rem;
+}
+
+.page-title {
+    font-family: 'Cinzel', serif;
+    font-size: 4rem;
+    color: var(--gold);
+    margin-bottom: 1rem;
+    text-shadow: 0 0 30px rgba(211, 166, 37, 0.5);
+}
+
+.page-subtitle {
+    font-size: 1.5rem;
+    color: rgba(244, 244, 244, 0.8);
+}
+
+.story-page,
+.characters-page,
+.spells-page,
+.gallery-page,
+.houses-page {
+    padding: 2rem;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.story-content {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.story-block {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    margin-bottom: 4rem;
+    align-items: center;
+    opacity: 0;
+    animation: fadeInUp 1s ease-out forwards;
+}
+
+.story-block:nth-child(even) {
+    animation-delay: 0.2s;
+}
+
+.story-block:nth-child(odd) {
+    animation-delay: 0.4s;
+}
+
+.story-image {
+    height: 400px;
+    background: linear-gradient(135deg, rgba(211, 166, 37, 0.2), rgba(10, 14, 39, 0.8)),
+                url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400"><rect fill="%23333" width="600" height="400"/></svg>');
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    border: 2px solid rgba(211, 166, 37, 0.3);
+    transition: all 0.3s ease;
+}
+
+.story-image:hover {
+    transform: scale(1.05);
+    border-color: var(--gold);
+    box-shadow: 0 15px 40px rgba(211, 166, 37, 0.3);
+}
+
+.story-text h2 {
+    font-family: 'Cinzel', serif;
+    font-size: 2.5rem;
+    color: var(--gold);
+    margin-bottom: 1.5rem;
+}
+
+.story-text p {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+    color: rgba(244, 244, 244, 0.9);
+}
+
+.timeline-section {
+    margin: 6rem 0;
+    padding: 3rem;
+    background: rgba(211, 166, 37, 0.05);
+    border-radius: 15px;
+}
+
+.timeline-title {
+    font-family: 'Cinzel', serif;
+    font-size: 2.5rem;
+    color: var(--gold);
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.timeline {
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem 0;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: var(--gold);
+    transform: translateX(-50%);
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 3rem;
+    display: flex;
+    align-items: center;
+}
+
+.timeline-item:nth-child(odd) {
+    flex-direction: row-reverse;
+}
+
+.timeline-marker {
+    position: absolute;
+    left: 50%;
+    width: 20px;
+    height: 20px;
+    background: var(--gold);
+    border-radius: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+    box-shadow: 0 0 20px rgba(211, 166, 37, 0.5);
+}
+
+.timeline-content {
+    width: 45%;
+    padding: 1.5rem;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+    border: 2px solid rgba(211, 166, 37, 0.3);
+    transition: all 0.3s ease;
+}
+
+.timeline-content:hover {
+    transform: translateY(-5px);
+    border-color: var(--gold);
+    box-shadow: 0 10px 30px rgba(211, 166, 37, 0.2);
+}
+
+.timeline-content h3 {
+    font-family: 'Cinzel', serif;
+    color: var(--gold);
+    margin-bottom: 0.5rem;
+}
+
+.timeline-content p {
+    color: rgba(244, 244, 244, 0.8);
+    line-height: 1.6;
+}
+
+.magic-facts {
+    margin: 4rem 0;
+}
+
+.facts-title {
+    font-family: 'Cinzel', serif;
+    font-size: 2.5rem;
+    color: var(--gold);
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.facts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.fact-card {
+    padding: 2rem;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    border: 2px solid rgba(211, 166, 37, 0.3);
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.fact-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--gold);
+    box-shadow: 0 15px 40px rgba(211, 166, 37, 0.3);
+}
+
+.fact-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.fact-card h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 1.5rem;
+    color: var(--gold);
+    margin-bottom: 1rem;
+}
+
+.fact-card p {
+    color: rgba(244, 244, 244, 0.8);
+    line-height: 1.6;
+}
+
+.filter-section {
+    padding: 2rem;
+    margin-bottom: 3rem;
+}
+
+.filter-container {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.filter-group {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.filter-group label {
+    font-family: 'Cinzel', serif;
+    color: var(--gold);
+    font-size: 1.1rem;
+}
+
+.characters-gallery {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.characters-grid-full {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 3rem;
+}
+
+.character-card-full {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    overflow: hidden;
+    border: 2px solid rgba(211, 166, 37, 0.3);
+    transition: all 0.4s ease;
+}
+
+.character-card-full:hover {
+    transform: translateY(-10px);
+    border-color: var(--gold);
+    box-shadow: 0 20px 50px rgba(211, 166, 37, 0.3);
+}
+
+.character-image-full {
+    height: 300px;
+    background: linear-gradient(to bottom, transparent, rgba(10, 14, 39, 0.9)),
+                url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300"><rect fill="%23444" width="400" height="300"/></svg>');
+    background-size: cover;
+    background-position: center;
+}
+
+.character-details {
+    padding: 2rem;
+}
+
+.house-badge {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    letter-spacing: 1px;
+}
+
+.gryffindor-badge {
+    background: var(--gryffindor-primary);
+    color: var(--gryffindor-secondary);
+}
+
+.slytherin-badge {
+    background: var(--slytherin-primary);
+    color: #fff;
+}
+
+.ravenclaw-badge {
+    background: var(--ravenclaw-primary);
+    color: var(--ravenclaw-secondary);
+}
+
+.hufflepuff-badge {
+    background: var(--hufflepuff-primary);
+    color: var(--hufflepuff-secondary);
+}
+
+.character-details h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 2rem;
+    color: var(--gold);
+    margin-bottom: 0.5rem;
+}
+
+.character-role {
+    font-size: 1.1rem;
+    color: rgba(244, 244, 244, 0.7);
+    margin-bottom: 1rem;
+}
+
+.character-description {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: rgba(244, 244, 244, 0.8);
+    margin-bottom: 1.5rem;
+}
+
+.character-stats {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.stat {
+    font-size: 0.95rem;
+    color: rgba(244, 244, 244, 0.7);
+}
+
+.spell-filter-section {
+    padding: 2rem;
+    margin-bottom: 3rem;
+}
+
+.filter-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+}
+
+.filter-tab {
+    padding: 0.75rem 1.5rem;
+    background: rgba(255, 255, 255, 0.05);
+    border: 2px solid rgba(211, 166, 37, 0.3);
+    color: var(--light-text);
+    font-family: 'Cinzel', serif;
+    font-size: 0.95rem;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.filter-tab:hover,
+.filter-tab.active {
+    background: var(--gold);
+    color: #000;
+    border-color: var(--gold);
+    transform: translateY(-3px);
+}
+
+.search-box {
+    display: flex;
+    justify-content: center;
+}
+
+.search-box input {
+    width: 100%;
+    max-width: 500px;
+    padding: 1rem 2rem;
+    background: rgba(255, 255, 255, 0.05);
+    border: 2px solid rgba(211, 166, 37, 0.3);
+    border-radius: 30px;
+    color: var(--light-text);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.search-box input:focus {
+    outline: none;
+    border-color: var(--gold);
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.spells-collection {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.spells-grid-detailed {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 3rem;
+}
+
+.spell-card-detailed {
+    display: flex;
+    gap: 2rem;
+    padding: 2rem;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    border: 2px solid rgba(211, 166, 37, 0.3);
+    transition: all 0.4s ease;
+    align-items: center;
+}
+
+.spell-card-detailed:hover {
+    transform: translateY(-10px);
+    border-color: var(--gold);
+    box-shadow: 0 20px 50px rgba(211, 166, 37, 0.3);
+}
+
+.spell-icon-large {
+    width: 100px;
+    height: 100px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3rem;
+    position: relative;
+}
+
+.lumos-icon {
+    background: radial-gradient(circle, rgba(255, 215, 0, 0.4), transparent);
+    animation: glow 2s ease-in-out infinite;
+}
+
+.expelliarmus-icon {
+    background: radial-gradient(circle, rgba(255, 100, 100, 0.4), transparent);
+    animation: glow 2s ease-in-out infinite;
+}
+
+.protego-icon {
+    background: radial-gradient(circle, rgba(100, 100, 255, 0.4), transparent);
+    animation: glow 2s ease-in-out infinite;
+}
+
+.stupefy-icon {
+    background: radial-gradient(circle, rgba(255, 0, 0, 0.4), transparent);
+    animation: glow 2s ease-in-out infinite;
+}
+
+.avada-icon {
+    background: radial-gradient(circle, rgba(0, 255, 0, 0.4), transparent);
+    animation: glow 2s ease-in-out infinite;
+}
+
+.patronus-icon {
+    background: radial-gradient(circle, rgba(200, 200, 255, 0.4), transparent);
+    animation: glow 2s ease-in-out infinite;
+}
+
+.wingardium-icon {
+    background: radial-gradient(circle, rgba(150, 150, 255, 0.4), transparent);
+    animation: glow 2s ease-in-out infinite;
+}
+
+.accio-icon {
+    background: radial-gradient(circle, rgba(100, 200, 255, 0.4), transparent);
+    animation: glow 2s ease-in-out infinite;
+}
+
+.crucio-icon {
+    background: radial-gradient(circle, rgba(200, 0, 0, 0.4), transparent);
+    animation: glow 2s ease-in-out infinite;
+}
+
+.imperio-icon {
+    background: radial-gradient(circle, rgba(150, 0, 200, 0.4), transparent);
+    animation: glow 2s ease-in-out infinite;
+}
+
+.episkey-icon {
+    background: radial-gradient(circle, rgba(0, 255, 100, 0.4), transparent);
+    animation: glow 2s ease-in-out infinite;
+}
+
+.alohomora-icon {
+    background: radial-gradient(circle, rgba(200, 200, 0, 0.4), transparent);
+    animation: glow 2s ease-in-out infinite;
+}
+
+.spell-icon-large::before {
+    content: '✨';
+    font-size: 2.5rem;
+}
+
+.spell-info {
+    flex: 1;
+}
+
+.spell-name-large {
+    font-family: 'Cinzel', serif;
+    font-size: 1.8rem;
+    color: var(--gold);
+    margin-bottom: 0.5rem;
+}
+
+.spell-category-badge {
+    display: inline-block;
+    padding: 0.3rem 0.8rem;
+    border-radius: 15px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    letter-spacing: 1px;
+}
+
+.charm-badge {
+    background: rgba(100, 100, 255, 0.3);
+    color: #aaf;
+}
+
+.defense-badge {
+    background: rgba(100, 200, 255, 0.3);
+    color: #aef;
+}
+
+.curse-badge {
+    background: rgba(200, 0, 0, 0.3);
+    color: #faa;
+}
+
+.healing-badge {
+    background: rgba(0, 255, 100, 0.3);
+    color: #afa;
+}
+
+.transfiguration-badge {
+    background: rgba(200, 100, 255, 0.3);
+    color: #daf;
+}
+
+.spell-effect {
+    font-size: 1.1rem;
+    color: rgba(244, 244, 244, 0.8);
+    margin-bottom: 0.5rem;
+}
+
+.spell-description {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: rgba(244, 244, 244, 0.7);
+    margin-bottom: 1rem;
+}
+
+.spell-details {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    margin-bottom: 1rem;
+}
+
+.spell-detail-item {
+    font-size: 0.85rem;
+    color: rgba(244, 244, 244, 0.6);
+}
+
+.learn-spell-btn {
+    padding: 0.5rem 1.5rem;
+    background: transparent;
+    border: 2px solid var(--gold);
+    color: var(--gold);
+    font-family: 'Cinzel', serif;
+    font-size: 0.9rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.learn-spell-btn:hover {
+    background: var(--gold);
+    color: #000;
+}
+
+.spell-categories-info {
+    max-width: 1200px;
+    margin: 6rem auto;
+    padding: 3rem;
+    background: rgba(211, 166, 37, 0.05);
+    border-radius: 15px;
+}
+
+.info-title {
+    font-family: 'Cinzel', serif;
+    font-size: 2.5rem;
+    color: var(--gold);
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.categories-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.category-info-card {
+    padding: 2rem;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+    border: 2px solid rgba(211, 166, 37, 0.3);
+    transition: all 0.3s ease;
+}
+
+.category-info-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--gold);
+    box-shadow: 0 10px 30px rgba(211, 166, 37, 0.2);
+}
+
+.category-info-card h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 1.5rem;
+    color: var(--gold);
+    margin-bottom: 1rem;
+}
+
+.category-info-card p {
+    color: rgba(244, 244, 244, 0.8);
+    line-height: 1.6;
+}
+
+.gallery-filter {
+    padding: 2rem;
+    margin-bottom: 3rem;
+}
+
+.gallery-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.gallery-tab {
+    padding: 0.75rem 1.5rem;
+    background: rgba(255, 255, 255, 0.05);
+    border: 2px solid rgba(211, 166, 37, 0.3);
+    color: var(--light-text);
+    font-family: 'Cinzel', serif;
+    font-size: 0.95rem;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.gallery-tab:hover,
+.gallery-tab.active {
+    background: var(--gold);
+    color: #000;
+    border-color: var(--gold);
+    transform: translateY(-3px);
+}
+
+.gallery-grid-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.gallery-item {
+    position: relative;
+    height: 300px;
+    border-radius: 15px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    border: 2px solid transparent;
+}
+
+.gallery-item:hover {
+    transform: scale(1.05);
+    border-color: var(--gold);
+    box-shadow: 0 20px 50px rgba(211, 166, 37, 0.4);
+}
+
+.gallery-image {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(211, 166, 37, 0.3), rgba(10, 14, 39, 0.7)),
+                url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300"><rect fill="%23555" width="300" height="300"/></svg>');
+    background-size: cover;
+    background-position: center;
+    transition: all 0.4s ease;
+}
+
+.gallery-item:hover .gallery-image {
+    transform: scale(1.1);
+}
+
+.gallery-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(10, 14, 39, 0.95), transparent);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 2rem;
+    opacity: 0;
+    transition: all 0.4s ease;
+}
+
+.gallery-item:hover .gallery-overlay {
+    opacity: 1;
+}
+
+.gallery-overlay h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 1.5rem;
+    color: var(--gold);
+    margin-bottom: 0.5rem;
+}
+
+.gallery-overlay p {
+    color: var(--light-text);
+    font-size: 0.95rem;
+}
+
+.featured-locations {
+    max-width: 1200px;
+    margin: 6rem auto;
+    padding: 2rem;
+}
+
+.locations-showcase {
+    margin-top: 3rem;
+}
+
+.location-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    margin-bottom: 4rem;
+    align-items: center;
+}
+
+.location-card.reverse {
+    direction: rtl;
+}
+
+.location-card.reverse .location-content {
+    direction: ltr;
+}
+
+.location-image-large {
+    height: 400px;
+    background: linear-gradient(135deg, rgba(211, 166, 37, 0.2), rgba(10, 14, 39, 0.7)),
+                url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400"><rect fill="%23666" width="600" height="400"/></svg>');
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    border: 2px solid rgba(211, 166, 37, 0.3);
+    transition: all 0.4s ease;
+}
+
+.location-image-large:hover {
+    transform: scale(1.05);
+    border-color: var(--gold);
+    box-shadow: 0 20px 50px rgba(211, 166, 37, 0.3);
+}
+
+.location-content h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 2rem;
+    color: var(--gold);
+    margin-bottom: 1rem;
+}
+
+.location-content p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: rgba(244, 244, 244, 0.9);
+}
+
+.sorting-section {
+    max-width: 1000px;
+    margin: 4rem auto;
+    padding: 3rem;
+    background: rgba(211, 166, 37, 0.05);
+    border-radius: 15px;
+    text-align: center;
+}
+
+.sorting-container h2 {
+    font-family: 'Cinzel', serif;
+    font-size: 2.5rem;
+    color: var(--gold);
+    margin-bottom: 1.5rem;
+}
+
+.sorting-description {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: rgba(244, 244, 244, 0.9);
+    margin-bottom: 2rem;
+}
+
+.sorting-hat-container {
+    margin-top: 2rem;
+}
+
+.sorting-hat-image {
+    width: 150px;
+    height: 150px;
+    margin: 0 auto 2rem;
+    background: radial-gradient(circle, rgba(139, 69, 19, 0.5), transparent);
+    border-radius: 50%;
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+
+.sorting-quote {
+    font-family: 'Cinzel', serif;
+    font-size: 1.3rem;
+    font-style: italic;
+    color: var(--gold);
+    padding: 2rem;
+    border-left: 3px solid var(--gold);
+    margin: 2rem auto;
+    max-width: 600px;
+}
+
+.house-details-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.house-detail {
+    margin-bottom: 6rem;
+    padding: 3rem;
+    border-radius: 20px;
+    border: 3px solid;
+    background: rgba(255, 255, 255, 0.02);
+}
+
+.gryffindor-detail {
+    border-color: var(--gryffindor-secondary);
+    background: linear-gradient(135deg, rgba(116, 0, 1, 0.1), transparent);
+}
+
+.slytherin-detail {
+    border-color: var(--slytherin-primary);
+    background: linear-gradient(135deg, rgba(26, 71, 42, 0.1), transparent);
+}
+
+.ravenclaw-detail {
+    border-color: var(--ravenclaw-secondary);
+    background: linear-gradient(135deg, rgba(14, 26, 64, 0.1), transparent);
+}
+
+.hufflepuff-detail {
+    border-color: var(--hufflepuff-primary);
+    background: linear-gradient(135deg, rgba(255, 216, 0, 0.1), transparent);
+}
+
+.house-header-large {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.house-emblem-large {
+    width: 150px;
+    height: 150px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 5rem;
+    flex-shrink: 0;
+}
+
+.house-title-group h2 {
+    font-family: 'Cinzel', serif;
+    font-size: 3rem;
+    color: var(--gold);
+    margin-bottom: 0.5rem;
+}
+
+.house-motto {
+    font-family: 'Cinzel', serif;
+    font-size: 1.3rem;
+    font-style: italic;
+    color: rgba(244, 244, 244, 0.8);
+}
+
+.house-info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.info-item {
+    padding: 1.5rem;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+    border: 2px solid rgba(211, 166, 37, 0.2);
+    text-align: center;
+}
+
+.info-item h4 {
+    font-family: 'Cinzel', serif;
+    color: var(--gold);
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+}
+
+.info-item p {
+    color: rgba(244, 244, 244, 0.8);
+}
+
+.house-description {
+    margin-bottom: 3rem;
+}
+
+.house-description h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 2rem;
+    color: var(--gold);
+    margin-bottom: 1rem;
+}
+
+.house-description p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: rgba(244, 244, 244, 0.9);
+    margin-bottom: 1.5rem;
+}
+
+.traits-list {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-top: 1.5rem;
+}
+
+.trait-badge {
+    padding: 0.5rem 1.5rem;
+    background: rgba(211, 166, 37, 0.2);
+    border: 2px solid var(--gold);
+    border-radius: 20px;
+    color: var(--gold);
+    font-family: 'Cinzel', serif;
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+.notable-members h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 2rem;
+    color: var(--gold);
+    margin-bottom: 1rem;
+}
+
+.notable-members ul {
+    list-style: none;
+}
+
+.notable-members ul li {
+    padding: 0.75rem 0;
+    border-bottom: 1px solid rgba(211, 166, 37, 0.2);
+    color: rgba(244, 244, 244, 0.8);
+    font-size: 1.1rem;
+}
+
+.notable-members ul li:last-child {
+    border-bottom: none;
+}
+
+.house-points-section {
+    max-width: 1200px;
+    margin: 6rem auto;
+    padding: 3rem;
+    background: rgba(211, 166, 37, 0.05);
+    border-radius: 15px;
+    text-align: center;
+}
+
+.section-description {
+    font-size: 1.2rem;
+    color: rgba(244, 244, 244, 0.8);
+    margin-bottom: 3rem;
+}
+
+.house-points-display {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.points-item {
+    padding: 2rem;
+    border-radius: 15px;
+    border: 3px solid;
+    background: rgba(255, 255, 255, 0.05);
+    transition: all 0.3s ease;
+}
+
+.points-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(211, 166, 37, 0.3);
+}
+
+.gryffindor-points {
+    border-color: var(--gryffindor-secondary);
+}
+
+.slytherin-points {
+    border-color: var(--slytherin-primary);
+}
+
+.ravenclaw-points {
+    border-color: var(--ravenclaw-secondary);
+}
+
+.hufflepuff-points {
+    border-color: var(--hufflepuff-primary);
+}
+
+.house-icon-small {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 1rem;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.points-item h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 1.5rem;
+    color: var(--gold);
+    margin-bottom: 1rem;
+}
+
+.points-count {
+    font-family: 'Cinzel', serif;
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--gold);
+}
+
+@media (max-width: 1024px) {
+    .hero-content {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .main-title {
+        font-size: 3rem;
+    }
+
+    .hero-image {
+        height: 400px;
+    }
+
+    .story-block,
+    .location-card {
+        grid-template-columns: 1fr;
+    }
+
+    .timeline::before {
+        left: 20px;
+    }
+
+    .timeline-marker {
+        left: 20px;
+    }
+
+    .timeline-item {
+        flex-direction: row !important;
+        padding-left: 50px;
+    }
+
+    .timeline-content {
+        width: 100%;
+    }
+
+    .spells-grid-detailed {
+        grid-template-columns: 1fr;
+    }
+
+    .spell-card-detailed {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .house-header-large {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 1rem;
+    }
+
+    .menu-toggle {
+        display: flex;
+    }
+
+    .nav-menu {
+        position: fixed;
+        top: 70px;
+        left: -100%;
+        width: 100%;
+        background: rgba(10, 14, 39, 0.98);
+        flex-direction: column;
+        padding: 2rem;
+        gap: 1rem;
+        transition: left 0.3s ease;
+        border-top: 2px solid rgba(211, 166, 37, 0.3);
+    }
+
+    .nav-menu.active {
+        left: 0;
+    }
+
+    .main-title {
+        font-size: 2.5rem;
+    }
+
+    .page-title {
+        font-size: 2.5rem;
+    }
+
+    .hero-description {
+        font-size: 1.1rem;
+    }
+
+    .stats-container {
+        flex-direction: column;
+    }
+
+    .stat-number {
+        font-size: 3rem;
+    }
+
+    .characters-grid,
+    .spells-grid,
+    .houses-grid,
+    .facts-grid,
+    .categories-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .filter-container {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .filter-group {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .btn {
+        text-align: center;
+    }
+
+    .section-title {
+        font-size: 2rem;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .main-title {
+        font-size: 2rem;
+    }
+
+    .page-title {
+        font-size: 2rem;
+    }
+
+    .welcome-text {
+        font-size: 1.2rem;
+    }
+
+    .hero-description {
+        font-size: 1rem;
+    }
+
+    .section-title {
+        font-size: 1.5rem;
+    }
+
+    .stat-number {
+        font-size: 2.5rem;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .characters-grid-full {
+        grid-template-columns: 1fr;
+    }
+
+    .house-title-group h2 {
+        font-size: 2rem;
+    }
+
+    .sorting-quote {
+        font-size: 1.1rem;
+        padding: 1rem;
+    }
+}
+
+.fade-in-up {
+    opacity: 0;
+    animation: fadeInUp 1s ease-out forwards;
+}

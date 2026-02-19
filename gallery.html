@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Wizarding World</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="stars"></div>
+    <div class="twinkling"></div>
+    
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="story.html">STORY</a></li>
+                <li><a href="characters.html">CHARACTERS</a></li>
+                <li><a href="spells.html">SPELL</a></li>
+                <li><a href="gallery.html" class="active">GALLERY</a></li>
+                <li><a href="houses.html">HOUSES</a></li>
+            </ul>
+            <div class="designer-credit">DESIGN BY NURANAJAFAR</div>
+        </div>
+    </nav>
+
+    <main class="gallery-page">
+        <section class="page-header">
+            <h1 class="page-title">Magical Gallery</h1>
+            <p class="page-subtitle">Explore the wonders of the wizarding world</p>
+        </section>
+
+        <section class="gallery-filter">
+            <div class="gallery-tabs">
+                <button class="gallery-tab active" data-filter="all">All</button>
+                <button class="gallery-tab" data-filter="castle">Castle</button>
+                <button class="gallery-tab" data-filter="characters">Characters</button>
+                <button class="gallery-tab" data-filter="creatures">Creatures</button>
+                <button class="gallery-tab" data-filter="places">Places</button>
+                <button class="gallery-tab" data-filter="artifacts">Artifacts</button>
+            </div>
+        </section>
+
+        <section class="gallery-grid-container">
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="castle">
+                    <div class="gallery-image hogwarts-castle"></div>
+                    <div class="gallery-overlay">
+                        <h3>Hogwarts Castle</h3>
+                        <p>The magnificent school of magic</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="castle">
+                    <div class="gallery-image great-hall"></div>
+                    <div class="gallery-overlay">
+                        <h3>Great Hall</h3>
+                        <p>Where feasts and ceremonies take place</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="places">
+                    <div class="gallery-image diagon-alley"></div>
+                    <div class="gallery-overlay">
+                        <h3>Diagon Alley</h3>
+                        <p>The magical shopping district</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="places">
+                    <div class="gallery-image hogsmeade"></div>
+                    <div class="gallery-overlay">
+                        <h3>Hogsmeade Village</h3>
+                        <p>The only all-wizarding village in Britain</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="creatures">
+                    <div class="gallery-image hippogriff"></div>
+                    <div class="gallery-overlay">
+                        <h3>Hippogriff</h3>
+                        <p>Proud magical creature, half-eagle half-horse</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="creatures">
+                    <div class="gallery-image phoenix"></div>
+                    <div class="gallery-overlay">
+                        <h3>Phoenix</h3>
+                        <p>Legendary bird that is reborn from ashes</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="creatures">
+                    <div class="gallery-image dragon"></div>
+                    <div class="gallery-overlay">
+                        <h3>Dragon</h3>
+                        <p>Powerful and dangerous magical creature</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="artifacts">
+                    <div class="gallery-image elder-wand"></div>
+                    <div class="gallery-overlay">
+                        <h3>Elder Wand</h3>
+                        <p>The most powerful wand in existence</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="artifacts">
+                    <div class="gallery-image sorting-hat"></div>
+                    <div class="gallery-overlay">
+                        <h3>Sorting Hat</h3>
+                        <p>Ancient hat that sorts students into houses</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="artifacts">
+                    <div class="gallery-image time-turner"></div>
+                    <div class="gallery-overlay">
+                        <h3>Time-Turner</h3>
+                        <p>Device capable of time travel</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="castle">
+                    <div class="gallery-image common-room"></div>
+                    <div class="gallery-overlay">
+                        <h3>Common Room</h3>
+                        <p>Where house members gather and relax</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="castle">
+                    <div class="gallery-image library"></div>
+                    <div class="gallery-overlay">
+                        <h3>Hogwarts Library</h3>
+                        <p>Vast collection of magical knowledge</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="places">
+                    <div class="gallery-image forbidden-forest"></div>
+                    <div class="gallery-overlay">
+                        <h3>Forbidden Forest</h3>
+                        <p>Dark and mysterious forest full of creatures</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="places">
+                    <div class="gallery-image quidditch-pitch"></div>
+                    <div class="gallery-overlay">
+                        <h3>Quidditch Pitch</h3>
+                        <p>Where the magical sport is played</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="creatures">
+                    <div class="gallery-image basilisk"></div>
+                    <div class="gallery-overlay">
+                        <h3>Basilisk</h3>
+                        <p>Giant serpent from the Chamber of Secrets</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="creatures">
+                    <div class="gallery-image thestral"></div>
+                    <div class="gallery-overlay">
+                        <h3>Thestral</h3>
+                        <p>Skeletal winged horse, visible only to those who've seen death</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="artifacts">
+                    <div class="gallery-image marauders-map"></div>
+                    <div class="gallery-overlay">
+                        <h3>Marauder's Map</h3>
+                        <p>Magical map showing everyone's location in Hogwarts</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="artifacts">
+                    <div class="gallery-image pensieve"></div>
+                    <div class="gallery-overlay">
+                        <h3>Pensieve</h3>
+                        <p>Device for reviewing and storing memories</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="castle">
+                    <div class="gallery-image astronomy-tower"></div>
+                    <div class="gallery-overlay">
+                        <h3>Astronomy Tower</h3>
+                        <p>Highest tower of Hogwarts Castle</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="places">
+                    <div class="gallery-image platform-nine"></div>
+                    <div class="gallery-overlay">
+                        <h3>Platform 9¾</h3>
+                        <p>Secret platform for the Hogwarts Express</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="featured-locations">
+            <h2 class="section-title">Featured Locations</h2>
+            <div class="locations-showcase">
+                <div class="location-card">
+                    <div class="location-image-large castle-night"></div>
+                    <div class="location-content">
+                        <h3>Hogwarts at Night</h3>
+                        <p>The castle is perhaps most magical when illuminated against the dark Scottish sky. The countless towers and turrets create a breathtaking silhouette, while lights from windows suggest the warmth and activity within. The enchanted ceiling of the Great Hall reflects the starry sky above, creating an atmosphere of wonder and mystery.</p>
+                    </div>
+                </div>
+
+                <div class="location-card reverse">
+                    <div class="location-content">
+                        <h3>The Black Lake</h3>
+                        <p>This large body of water borders the castle grounds and is home to various magical creatures including merpeople, grindylows, and a giant squid. Students often visit its shores to relax, study, or simply enjoy the peaceful atmosphere. First-year students cross the lake by boat on their first journey to Hogwarts.</p>
+                    </div>
+                    <div class="location-image-large black-lake"></div>
+                </div>
+
+                <div class="location-card">
+                    <div class="location-image-large chamber-secrets"></div>
+                    <div class="location-content">
+                        <h3>Chamber of Secrets</h3>
+                        <p>Built by Salazar Slytherin deep beneath the school, this legendary chamber remained hidden for centuries. Accessible only to his heir through Parseltongue, it once housed a fearsome Basilisk. The chamber's existence remained a mystery until Harry Potter discovered and entered it in his second year.</p>
+                    </div>
+                </div>
+
+                <div class="location-card reverse">
+                    <div class="location-content">
+                        <h3>Room of Requirement</h3>
+                        <p>Also known as the Come and Go Room, this magical space appears only when a person has real need of it. The room configures itself to meet the specific requirements of the seeker, making it one of the castle's most versatile and mysterious locations. It played a crucial role during the formation of Dumbledore's Army.</p>
+                    </div>
+                    <div class="location-image-large room-requirement"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Hogwarts School</h4>
+                <p>of Witchcraft and Wizardry</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="story.html">About</a></li>
+                    <li><a href="characters.html">Characters</a></li>
+                    <li><a href="spells.html">Spells</a></li>
+                    <li><a href="houses.html">Houses</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Connect</h4>
+                <p>Join the magical community</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Wizarding World. All rights reserved. Design by INAAIYA</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

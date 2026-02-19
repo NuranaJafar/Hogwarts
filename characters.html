@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Characters - Wizarding World</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="stars"></div>
+    <div class="twinkling"></div>
+    
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="story.html">STORY</a></li>
+                <li><a href="characters.html" class="active">CHARACTERS</a></li>
+                <li><a href="spells.html">SPELL</a></li>
+                <li><a href="gallery.html">GALLERY</a></li>
+                <li><a href="houses.html">HOUSES</a></li>
+            </ul>
+            <div class="designer-credit">DESIGN BY NURANAJAFAR</div>
+        </div>
+    </nav>
+
+    <main class="characters-page">
+        <section class="page-header">
+            <h1 class="page-title">Magical Characters</h1>
+            <p class="page-subtitle">Meet the witches and wizards of Hogwarts</p>
+        </section>
+
+        <section class="filter-section">
+            <div class="filter-container">
+                <div class="filter-group">
+                    <label>House:</label>
+                    <select id="houseFilter">
+                        <option value="all">All Houses</option>
+                        <option value="gryffindor">Gryffindor</option>
+                        <option value="slytherin">Slytherin</option>
+                        <option value="ravenclaw">Ravenclaw</option>
+                        <option value="hufflepuff">Hufflepuff</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>Role:</label>
+                    <select id="roleFilter">
+                        <option value="all">All Roles</option>
+                        <option value="student">Student</option>
+                        <option value="professor">Professor</option>
+                        <option value="staff">Staff</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>Sort by:</label>
+                    <select id="sortBy">
+                        <option value="name">Name</option>
+                        <option value="house">House</option>
+                        <option value="year">Year</option>
+                    </select>
+                </div>
+            </div>
+        </section>
+
+        <section class="characters-gallery">
+            <div class="characters-grid-full">
+                <div class="character-card-full" data-house="gryffindor" data-role="student">
+                    <div class="character-image-full harry"></div>
+                    <div class="character-details">
+                        <div class="house-badge gryffindor-badge">Gryffindor</div>
+                        <h3>Harry Potter</h3>
+                        <p class="character-role">Student - The Boy Who Lived</p>
+                        <p class="character-description">The youngest Seeker in a century, Harry Potter is known for his courage, loyalty, and the lightning-shaped scar on his forehead. He survived the Killing Curse and defeated Lord Voldemort.</p>
+                        <div class="character-stats">
+                            <span class="stat">⚡ Patronus: Stag</span>
+                            <span class="stat">🪄 Wand: Holly, Phoenix Feather</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="character-card-full" data-house="gryffindor" data-role="student">
+                    <div class="character-image-full hermione"></div>
+                    <div class="character-details">
+                        <div class="house-badge gryffindor-badge">Gryffindor</div>
+                        <h3>Hermione Granger</h3>
+                        <p class="character-role">Student - The Brightest Witch</p>
+                        <p class="character-description">Brilliant, brave, and fiercely loyal, Hermione is top of her class and one of Harry's closest friends. Her intelligence and quick thinking have saved the day countless times.</p>
+                        <div class="character-stats">
+                            <span class="stat">⚡ Patronus: Otter</span>
+                            <span class="stat">🪄 Wand: Vine, Dragon Heartstring</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="character-card-full" data-house="gryffindor" data-role="student">
+                    <div class="character-image-full ron"></div>
+                    <div class="character-details">
+                        <div class="house-badge gryffindor-badge">Gryffindor</div>
+                        <h3>Ron Weasley</h3>
+                        <p class="character-role">Student - Loyal Friend</p>
+                        <p class="character-description">From a large pure-blood family, Ron is Harry's first friend and most loyal companion. Despite his insecurities, he proves his bravery time and time again.</p>
+                        <div class="character-stats">
+                            <span class="stat">⚡ Patronus: Jack Russell Terrier</span>
+                            <span class="stat">🪄 Wand: Ash, Unicorn Hair</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="character-card-full" data-house="slytherin" data-role="student">
+                    <div class="character-image-full draco"></div>
+                    <div class="character-details">
+                        <div class="house-badge slytherin-badge">Slytherin</div>
+                        <h3>Draco Malfoy</h3>
+                        <p class="character-role">Student - Cunning Rival</p>
+                        <p class="character-description">From a wealthy pure-blood family, Draco is Harry's rival at Hogwarts. Though raised to follow dark paths, he ultimately shows moments of doubt and humanity.</p>
+                        <div class="character-stats">
+                            <span class="stat">⚡ Patronus: Unknown</span>
+                            <span class="stat">🪄 Wand: Hawthorn, Unicorn Hair</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="character-card-full" data-house="ravenclaw" data-role="student">
+                    <div class="character-image-full luna"></div>
+                    <div class="character-details">
+                        <div class="house-badge ravenclaw-badge">Ravenclaw</div>
+                        <h3>Luna Lovegood</h3>
+                        <p class="character-role">Student - Uniquely Wise</p>
+                        <p class="character-description">Eccentric and dreamy, Luna sees the world through a unique lens. Her open-mindedness and kindness make her a true friend and a valuable member of Dumbledore's Army.</p>
+                        <div class="character-stats">
+                            <span class="stat">⚡ Patronus: Hare</span>
+                            <span class="stat">🪄 Wand: Unknown</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="character-card-full" data-house="hufflepuff" data-role="student">
+                    <div class="character-image-full cedric"></div>
+                    <div class="character-details">
+                        <div class="house-badge hufflepuff-badge">Hufflepuff</div>
+                        <h3>Cedric Diggory</h3>
+                        <p class="character-role">Student - True Champion</p>
+                        <p class="character-description">Handsome, brave, and kind, Cedric embodied all that Hufflepuff stands for. As Triwizard Champion, he showed true sportsmanship until his tragic end.</p>
+                        <div class="character-stats">
+                            <span class="stat">⚡ Patronus: Unknown</span>
+                            <span class="stat">🪄 Wand: Ash, Unicorn Hair</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="character-card-full" data-house="gryffindor" data-role="professor">
+                    <div class="character-image-full dumbledore"></div>
+                    <div class="character-details">
+                        <div class="house-badge gryffindor-badge">Gryffindor</div>
+                        <h3>Albus Dumbledore</h3>
+                        <p class="character-role">Headmaster - The Greatest Wizard</p>
+                        <p class="character-description">The most powerful wizard of his time, Dumbledore is the wise and kind Headmaster of Hogwarts. His wisdom, power, and compassion guide Harry throughout his journey.</p>
+                        <div class="character-stats">
+                            <span class="stat">⚡ Patronus: Phoenix</span>
+                            <span class="stat">🪄 Wand: Elder Wand</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="character-card-full" data-house="slytherin" data-role="professor">
+                    <div class="character-image-full snape"></div>
+                    <div class="character-details">
+                        <div class="house-badge slytherin-badge">Slytherin</div>
+                        <h3>Severus Snape</h3>
+                        <p class="character-role">Professor - Complex Hero</p>
+                        <p class="character-description">The mysterious Potions Master with a complicated past. His true loyalty and love for Lily Potter shaped his every action, making him one of the bravest men Harry knew.</p>
+                        <div class="character-stats">
+                            <span class="stat">⚡ Patronus: Doe</span>
+                            <span class="stat">🪄 Wand: Unknown</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="character-card-full" data-house="gryffindor" data-role="professor">
+                    <div class="character-image-full mcgonagall"></div>
+                    <div class="character-details">
+                        <div class="house-badge gryffindor-badge">Gryffindor</div>
+                        <h3>Minerva McGonagall</h3>
+                        <p class="character-role">Professor - Transfiguration Master</p>
+                        <p class="character-description">Strict but fair, Professor McGonagall is the Deputy Headmistress and Head of Gryffindor House. An accomplished Animagus, she can transform into a tabby cat.</p>
+                        <div class="character-stats">
+                            <span class="stat">⚡ Patronus: Cat</span>
+                            <span class="stat">🪄 Wand: Fir, Dragon Heartstring</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="character-card-full" data-house="ravenclaw" data-role="professor">
+                    <div class="character-image-full flitwick"></div>
+                    <div class="character-details">
+                        <div class="house-badge ravenclaw-badge">Ravenclaw</div>
+                        <h3>Filius Flitwick</h3>
+                        <p class="character-role">Professor - Charms Expert</p>
+                        <p class="character-description">The tiny but talented Charms professor and Head of Ravenclaw House. A former dueling champion, his expertise in charm work is unmatched.</p>
+                        <div class="character-stats">
+                            <span class="stat">⚡ Patronus: Unknown</span>
+                            <span class="stat">🪄 Wand: Unknown</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="character-card-full" data-house="hufflepuff" data-role="professor">
+                    <div class="character-image-full sprout"></div>
+                    <div class="character-details">
+                        <div class="house-badge hufflepuff-badge">Hufflepuff</div>
+                        <h3>Pomona Sprout</h3>
+                        <p class="character-role">Professor - Herbology Master</p>
+                        <p class="character-description">The kind and knowledgeable Herbology professor and Head of Hufflepuff House. Her expertise with magical plants proved crucial during the Battle of Hogwarts.</p>
+                        <div class="character-stats">
+                            <span class="stat">⚡ Patronus: Unknown</span>
+                            <span class="stat">🪄 Wand: Unknown</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="character-card-full" data-house="gryffindor" data-role="staff">
+                    <div class="character-image-full hagrid"></div>
+                    <div class="character-details">
+                        <div class="house-badge gryffindor-badge">Gryffindor</div>
+                        <h3>Rubeus Hagrid</h3>
+                        <p class="character-role">Gamekeeper - Gentle Giant</p>
+                        <p class="character-description">The lovable half-giant who serves as Keeper of Keys and Grounds at Hogwarts. His love for magical creatures and fierce loyalty make him a treasured friend.</p>
+                        <div class="character-stats">
+                            <span class="stat">⚡ Patronus: Unknown</span>
+                            <span class="stat">🪄 Wand: Oak (broken, in umbrella)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Hogwarts School</h4>
+                <p>of Witchcraft and Wizardry</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="story.html">About</a></li>
+                    <li><a href="characters.html">Characters</a></li>
+                    <li><a href="spells.html">Spells</a></li>
+                    <li><a href="houses.html">Houses</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Connect</h4>
+                <p>Join the magical community</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Wizarding World. All rights reserved. Design by INAAIYA</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
